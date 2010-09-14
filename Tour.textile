@@ -30,10 +30,10 @@ You can disable this behaviour in the Options dialog.
 
 You can customize the mail header toolbar if you have <a href="https://addons.mozilla.org/en-US/thunderbird/addon/13564">CompactHeader</a> installed. Right-click on the toolbar and add the "view full conversation" button.
 
-!http://jonathan.xulforum.org/files/tour5.png!
+!http://jonathan.xulforum.org/files/tour6.png!
 
 This will enable you to view the thread in a separate tab for instance, with you own messages in the message list as well as in the conversation.
 
-!http://jonathan.xulforum.org/files/tour6.png!
+!http://jonathan.xulforum.org/files/tour7.png!
 
 See the [[FAQ]] for a full explanation concerning when a conversation is displayed and when a single message is displayed. 
