@@ -32,7 +32,7 @@ You can customize the mail header toolbar if you have <a href="https://addons.mo
 
 !http://jonathan.xulforum.org/files/tour6.png!
 
-This will enable you to view the thread in a separate tab for instance, with you own messages in the message list as well as in the conversation.
+This will enable you to view the thread in a separate tab for instance, with your own messages in the message list as well as in the conversation.
 
 !http://jonathan.xulforum.org/files/tour7.png!
 
