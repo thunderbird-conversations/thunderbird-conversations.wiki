@@ -15,7 +15,7 @@ This extension :
 
 See the screenshot below to witness those features in action or scroll down to see how to make the best out of this extension.
 
-!http://jonathan.xulforum.org/files/tour8.png!
+!http://jonathan.xulforum.org/files/tour9.png!
 
 <h1>Getting started</h1>
 
@@ -46,6 +46,14 @@ Sometimes, you replied to someone but that person hasn't replied to you yet. In 
 You can disable this behaviour in the Options dialog.
 
 <h1>More</h1>
+
+<h2>Keyboard navigation</h2>
+
+As of 2010-03-29, nightly builds have keyboard navigation enabled.
+
+<b>tab</b> will jump from the message list to the first message in the conversation. Pressing <b>tab</b> again will take you to the next message in the conversation, and so on. <b>shift-tab</b> will take you all the way back. When a message is focused, hit the <b>o</b> key to open or close a message.
+
+<h2>Extra features</h2>
 
 You can customize the mail header toolbar if you have <a href="https://addons.mozilla.org/en-US/thunderbird/addon/13564">CompactHeader</a> installed. Right-click on the toolbar and add the "view full conversation" button.
 
