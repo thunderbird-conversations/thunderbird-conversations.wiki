@@ -1,4 +1,4 @@
-You can customize the mail header toolbar if you have <a href="https://addons.mozilla.org/en-US/thunderbird/addon/13564">CompactHeader</a> installed. Right-click on the toolbar and add the "view full conversation" button.
+You can customize the mail header toolbar if you have Thunderbird 3.1, or <a href="https://addons.mozilla.org/en-US/thunderbird/addon/13564">CompactHeader</a> installed if you're running 3.0. Right-click on the toolbar and add the "view full conversation" button.
 
 !http://jonathan.xulforum.org/files/tour6.png!
 
