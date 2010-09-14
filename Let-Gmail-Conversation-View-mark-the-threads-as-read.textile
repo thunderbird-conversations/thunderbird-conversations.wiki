@@ -3,4 +3,6 @@ By default, Thunderbird marks a thread as read as soon as you click on it. Howev
 - *check* "always mark the whole thread as read when the conversation is displayed"
 - *uncheck* "mark the thread as read before the conversation is displayed"
 
+!http://jonathan.xulforum.org/files/tour16.png!
+
 This will disable the default Thunderbird behavior, and Gmail Conversation View will take care of marking all messages as read when the conversation is fully built.
