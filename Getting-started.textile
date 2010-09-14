@@ -12,9 +12,9 @@ If you just select a collapsed thread, you will see the conversation view.
 
 !http://jonathan.xulforum.org/files/tour2.png!
 
-The first message in the conversation is said to be folded. Only a short summary is displayed. You can unfold it to see the full message by clicking on the small arrow. There are also quite some useful buttons that are displayed next to the conversation title.
+The first message in the conversation is said to be folded. Only a short summary is displayed. You can unfold it to see the full message by clicking on the text snippet.
 
-There are quick links that allow you to reply to the message. To see more actions, click "..." next to forward. The small "A" will toggle between monospaced font and variable-width font for this message.
+Once you expand a message, various actions become available. To collapse the message, you can either double-click anywhere on the message, or use the grip at the bottom right corner of the message.
 
 <h2>Customizing Gmail Conversation View</h2>
 
