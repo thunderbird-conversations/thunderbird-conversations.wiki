@@ -16,8 +16,6 @@ That's <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=534449">bug 534449<
 That's <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=478167">bug 478167</a>. Basically, Thunderbird doesn't have a suitable representation of newsgroups messages. So until the bug is fixed, there's really nothing I can do.
 </li><li>There is some delay when unfolding a message / the message seems to resize very fast when I first open it.
 If <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=80713">bug 80713</a> was fixed, this would probably be handled much better, but as for now, I have to resort to ugly workarounds. Not much I can do here either.
-</li><li>Why are there no tooltips for the conversation buttons (mark all read, unfold all, fold all...)?
-This is <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=331772">bug 331772</a>...
 </li><li>There's nothing displayed in the conversation / messages are missing / I get the "GMail Conversation View cannot work" error message
 <ul><li>Please verify you didn't disable the "global database indexing" feature (Edit > Preferences (or Tools > Options) > Advanced > General).
 </li><li>Check for any error messages in Tools > Error Console and wait for Thunderbird to index all the messages (see Tools > Activity Manager).
