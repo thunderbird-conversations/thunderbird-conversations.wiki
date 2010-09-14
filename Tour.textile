@@ -1,1 +1,25 @@
-.
+<h1>Getting started</h1>
+
+After installing the extension, you should make sure you have enabled threaded view. In the picture below, the circled button will enable the threaded view. This means that messages will be sorted hierarchically just like the message in orange. We will say that threads like the orange one are __collapsed__.
+
+!http://jonathan.xulforum.org/files/tour1.png!
+
+If you just select a collapsed thread, you will see the conversation view.
+
+!http://jonathan.xulforum.org/files/tour2.png!
+
+The first message in the conversation is said to be folded. Only a short summary is displayed. You can unfold it to see the full message by clicking on the small arrow. There are also quite some useful buttons that are displayed next to the conversation title.
+
+There are quick links that allow you to reply to the message. To see more actions, click "..." next to forward. The small "A" will toggle between monospaced font and variable-width font for this message.
+
+!http://jonathan.xulforum.org/files/tour3.png!
+
+You can customize which buttons you want to see using the Options dialog. You can also choose whether you want a monospaced font by default, whether you want all your messages unfolded by default, and so on. By default, the extension will scroll the first unread message in the conversation into view. You can also customize this.
+
+!http://jonathan.xulforum.org/files/tour5.png!
+
+Sometimes, you replied to someone but that person hasn't replied to you yet. In those cases, there *is* a conversation underlying but Thunderbird doesn't display a thread. GMail conversation view is configured by default to fetch and display such conversations as soon as you select the message.
+
+!http://jonathan.xulforum.org/files/tour4.png!
+
+You can disable this behaviour in the Options dialog.
