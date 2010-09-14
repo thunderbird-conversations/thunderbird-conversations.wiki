@@ -6,11 +6,13 @@ See [[Tour]] for more details.
 </li><li>if you have an expanded thread, that means you want to see the individual messages
 </li><li>if there is no thread, automatically fetch the conversation (can be disabled through the options, on by default) if there is one when you select a single message
 </li><li>if you want to see the conversation without collapsing the thread, add the button to the main toolbar that allows you to trigger the conversation view manually (or install <a href="https://addons.mozilla.org/en-US/thunderbird/addon/13564">CompactHeader</a> and add the even smaller button to the mail toolbar).</li></ul>
+</li><li>I cannot click the small paperclip icon to display attachments!
+The paperclip icon is only meant to indicate that there is an attachment. More generally, the goal of GMail Conversation View is not to be a full replacement for viewing messages. Rather, it's intended to give a quick, simple view of a conversation. For more complex operations, including dealing with attachments, you are expected to click the sender's name to get to the traditional "single message" view.
 </li><li>Why does the blue header flicker when I scroll messages?
 That's <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=540911">bug 540911</a>. Disable HTML messages in the options if you can't stand it or vote on bugzilla and wait for it to be fixed.
 </li><li>I just sent a message, why isn't it displayed in the conversation ?
 That's <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=534449">bug 534449</a>. Open the Sent folder and let Thunderbird index messages.
-</li><li>You add-on doesn't work with newsgroups. Why?
+</li><li>Your add-on doesn't work with newsgroups. Why?
 That's <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=478167">bug 478167</a>. Basically, Thunderbird doesn't have a suitable representation of newsgroups messages. So until the bug is fixed, there's really nothing I can do.
 </li><li>There is some delay when unfolding a message / the message seems to resize very fast when I first open it.
 If <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=80713">bug 80713</a> was fixed, this would probably be handled much better, but as for now, I have to resort to ugly workarounds. Not much I can do here either.
