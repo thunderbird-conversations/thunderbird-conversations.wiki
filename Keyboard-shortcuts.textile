@@ -1,5 +1,3 @@
-<h1>Keyboard navigation</h1>
-
 As of 2010-03-29, nightly builds have keyboard navigation enabled.
 
 !http://jonathan.xulforum.org/files/tour9.png!
