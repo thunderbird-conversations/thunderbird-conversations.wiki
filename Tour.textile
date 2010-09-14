@@ -1,3 +1,5 @@
+The first part gives you a quick overview of the extension. The second part gives you detailed instructions on how to enable all the features. The last part gives some tips for a better experience.
+
 <h1>Overview</h1>
 
 This extension :
