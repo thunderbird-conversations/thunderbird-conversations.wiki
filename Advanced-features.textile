@@ -6,6 +6,8 @@ This will enable you to manually fetch a conversation. The dropdown arrow reveal
 
 !http://jonathan.xulforum.org/files/tour7.png!
 
-If you don't want to see the top half of the screen, only the conversation, just hold <b>shift</b> when clicking the "open thread in new tab" item. This also works for the button in the conversation toolbar (the "plus" button in the first screenshot).
+If you don't want to see the top half of the screen, only the conversation, just hold <b>shift</b> when clicking the "open thread in new tab" item. This also works for the button in the conversation toolbar (the "plus" button in the first screenshot). This results in the conversation taking all the screen (screenshot below).
+
+!http://jonathan.xulforum.org/files/tour10.png!
 
 See the [[FAQ]] for a full explanation concerning when a conversation is displayed and when a single message is displayed. 
