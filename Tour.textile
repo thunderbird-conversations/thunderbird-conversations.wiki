@@ -1,4 +1,11 @@
-The first part gives you a quick overview of the extension. The second part gives you detailed instructions on how to enable all the features. The last part gives some tips for a better experience.
+<h1>Table of contents</h1>
+
+There are three parts to this tour:
+<ul>
+<li>[[Getting started]]</li>
+<li>[[Keyboard shortcuts]]</li>
+<li>[[Advanced features]]</li>
+</ul>
 
 <h1>Overview</h1>
 
@@ -16,53 +23,3 @@ This extension :
 See the screenshot below to witness those features in action or scroll down to see how to make the best out of this extension.
 
 !http://jonathan.xulforum.org/files/tour9.png!
-
-<h1>Getting started</h1>
-
-__Please note that these screenshots are all taken from the development version. See <a href="http://www.xulforum.org/go_code">my website</a> for prepackaged builds.__
-
-After installing the extension, you should make sure you have enabled threaded view. In the picture below, the circled button will enable the threaded view. This means that messages will be sorted hierarchically just like the message in orange. We will say that threads like the orange one are __collapsed__.
-
-!http://jonathan.xulforum.org/files/tour1.png!
-
-If you just select a collapsed thread, you will see the conversation view.
-
-!http://jonathan.xulforum.org/files/tour2.png!
-
-The first message in the conversation is said to be folded. Only a short summary is displayed. You can unfold it to see the full message by clicking on the small arrow. There are also quite some useful buttons that are displayed next to the conversation title.
-
-There are quick links that allow you to reply to the message. To see more actions, click "..." next to forward. The small "A" will toggle between monospaced font and variable-width font for this message.
-
-!http://jonathan.xulforum.org/files/tour3.png!
-
-You can customize which buttons you want to see using the Options dialog. You can also choose whether you want a monospaced font by default, whether you want all your messages unfolded by default, and so on. By default, the extension will scroll the first unread message in the conversation into view. You can also customize this.
-
-!http://jonathan.xulforum.org/files/tour5.png!
-
-Sometimes, you replied to someone but that person hasn't replied to you yet. In those cases, there *is* a conversation underlying but Thunderbird doesn't display a thread. GMail conversation view is configured by default to fetch and display such conversations as soon as you select the message.
-
-!http://jonathan.xulforum.org/files/tour4.png!
-
-You can disable this behaviour in the Options dialog.
-
-<h1>More</h1>
-
-<h2>Keyboard navigation</h2>
-
-As of 2010-03-29, nightly builds have keyboard navigation enabled.
-
-<b>tab</b> will jump from the message list to the first message in the conversation. Pressing <b>tab</b> again will take you to the next message in the conversation, and so on. <b>shift-tab</b> will take you all the way back. When a message is focused, hit the <b>o</b> key to open or close a message. To go back to the message list, hit <b>backspace</b>. If you want to hide a message (before printing the conversation, for instance) just focus the message and hit <b>h</b>. If you want to detach the conversation into a separate tab, click the "plus" button (to open the thread in a new tab) while holding <b>shift</b>.
-
-<h2>Extra features</h2>
-
-You can customize the mail header toolbar if you have <a href="https://addons.mozilla.org/en-US/thunderbird/addon/13564">CompactHeader</a> installed. Right-click on the toolbar and add the "view full conversation" button.
-
-!http://jonathan.xulforum.org/files/tour6.png!
-
-This will enable you to manually fetch a conversation. The dropdown arrow reveals a "open thread in new tab" button that will enable you to view the thread in a separate tab for instance, with your own messages in the message list as well as in the conversation.
-
-!http://jonathan.xulforum.org/files/tour7.png!
-
-If you don't want to see the top half of the screen, only the conversation, just hold <b>shift</b> when clicking the "open thread in new tab" item. This also works for the button in the conversation toolbar (the "plus" button in the first screenshot).
-
-See the [[FAQ]] for a full explanation concerning when a conversation is displayed and when a single message is displayed. 
