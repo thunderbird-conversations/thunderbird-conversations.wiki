@@ -1,0 +1,11 @@
+This an often requested feature, but actually Thunderbird has enough to enable it without using my extension. Here are the instructions:
+
+<ul>
+<li>In the folder pane (left part of the screen), use the arrows to switch to "Unified folders" mode.<li>
+<li>Right-click Inbox, then select Properties.</li>
+<li>Click the "Choose..." button.</li>
+<li>Select all of your "Sent" folders.</li>
+<li>Click ok twice.</li>
+</ul>
+
+Voilà, now you're done, and the Unified Inbox will also display the messages you sent.
