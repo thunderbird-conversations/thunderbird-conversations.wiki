@@ -1,7 +1,7 @@
 By default, Thunderbird marks a thread as read as soon as you click on it. However, by the time the conversation is ready, all messages in thread have been marked as read, so you might miss unread messages as they won't be expanded. To workaround this undesirable behavior, in Tools > Addons > Gmail Conversation View > Preferences > Advanced, please:
 
-- *check* "always mark the whole thread as read when the conversation is displayed"
-- *uncheck* "mark the thread as read before the conversation is displayed"
+- *check* "mark the whole conversation as read after the conversation view has been displayed"
+- *uncheck* "mark the message list thread as read before the conversation view is displayed"
 
 !http://jonathan.xulforum.org/files/tour16.png!
 
