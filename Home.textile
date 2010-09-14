@@ -7,3 +7,4 @@ If you're new to this extension, you might take the [[Tour]]. If you have a prob
 - Enable the threaded view in your Inbox (see [[Getting started]])
 - Use a Gmail-style Inbox by [[Displaying your own messages in the Inbox]]
 - [[Don't expand threads by default]]
+- [[Let Gmail Conversation View mark the threads as read]]
