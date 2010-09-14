@@ -8,7 +8,7 @@ This extension :
 <li>Detects quoted parts and adds "- show quoted text -" links.</li>
 <li>Allows you to print the whole conversation.</li>
 <li>Vastly improves the UI by adding quick links for common operations (reply, forward...)</li>
-<li>Also add a tons of features: open the whole conversation in a new tab, mark the whole conversation as read in one click...</li>
+<li>Also adds a ton of features: open the whole conversation in a new tab, mark the whole conversation as read in one click...</li>
 </ul>
 
 See the screenshot below to witness those features in action or scroll down to see how to make the best out of this extension.
