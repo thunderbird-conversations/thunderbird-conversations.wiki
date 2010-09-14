@@ -1,6 +1,8 @@
 <ul>
 <li>How do I use this extension?
-Just enable the threaded view in your Inbox (usually by clicking on the first column header). When a thread is collapsed, just click on it and you will see the whole conversation. If the thread is expanded, the extension understands you want to view individual messages. If there is no thread in the Inbox, the extension will try to automatically find a conversation for you. You can disable this in the preferences.
+See [[Tour]] for more details.
+
+In a nutshell: just enable the threaded view in your Inbox (usually by clicking on the first column header). When a thread is collapsed, just click on it and you will see the whole conversation. If the thread is expanded, the extension understands you want to view individual messages. If there is no thread in the Inbox, the extension will try to automatically find a conversation for you. You can disable this in the preferences.
 </li><li>Why does the blue header flicker when I scroll messages ?
 That's <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=540911">bug 540911</a>. Disable HTML messages in the options if you can't stand it or vote on bugzilla and wait for it to be fixed.
 </li><li>I just sent a message, why isn't it displayed in the conversation ?
