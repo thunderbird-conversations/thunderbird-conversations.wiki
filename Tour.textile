@@ -5,7 +5,7 @@ This extension :
 <li>Displays your own messages in thread summaries.</li>
 <li>Automatically displays the thread summary even if only one message is visible in the Inbox.</li>
 <li>Collapses read emails and expands unread emails.</li>
-<li>Detects quoted parts and adds -show quoted text- links.</li>
+<li>Detects quoted parts and adds "- show quoted text -" links.</li>
 <li>Allows you to print the whole conversation.</li>
 <li>Vastly improves the UI by adding quick links for common operations (reply, forward...)</li>
 <li>Also add a tons of features: open the whole conversation in a new tab, mark the whole conversation as read in one click...</li>
