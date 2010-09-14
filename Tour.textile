@@ -1,5 +1,7 @@
 <h1>Getting started</h1>
 
+__Please note that these screenshots are all taken from the development version. See <a href="http://www.xulforum.org/go_code">my website</a> for prepackaged builds.__
+
 After installing the extension, you should make sure you have enabled threaded view. In the picture below, the circled button will enable the threaded view. This means that messages will be sorted hierarchically just like the message in orange. We will say that threads like the orange one are __collapsed__.
 
 !http://jonathan.xulforum.org/files/tour1.png!
