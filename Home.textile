@@ -2,7 +2,7 @@
 
 Thunderbird Conversations is a Thunderbird extension which, as the name implies, enables a conversation view in your Thunderbird. Notable features include:
 - a regular conversation view that fetches messages from all folders, and behaves just like Gmail's
-- integration with <a href="https://addons.mozilla.org/en-US/thunderbird/addon/211329/">Thunderbird Contacts</a>: participants have tooltips in the conversation, and you can view their avatars and profiles from Facebook, Twitter...
+- integration with <a href="https://addons.mozilla.org/en-US/thunderbird/addon/243985/">Thunderbird Contacts</a>: participants have tooltips in the conversation, and you can view their avatars and profiles from Facebook, Twitter...
 - a quick reply feature, with autocomplete, that allows you to reply to a thread in a snap,
 - and a few other bonus features.
 
