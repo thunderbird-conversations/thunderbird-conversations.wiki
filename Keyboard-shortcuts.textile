@@ -2,14 +2,14 @@ As of 2010-03-29, nightly builds have keyboard navigation enabled.
 
 !http://jonathan.xulforum.org/files/tour9.png!
 
-The cursor (blue triangle in the screenshot above) will tell you which message currently has focus.
+The grey outline will tell you which message currently has focus.
 
 <ul>
-<li><b>tab</b> will jump from the message list to the first message in the conversation. Pressing <b>n</b> will take you to the next message in the conversation, and so on. Pressing <b>p</b> will take you to the previous message in the conversation.</li>
+<li><b>tab</b> will jump from the message list to the first message in the conversation.</li>
+<li>Pressing <b>n</b> will take you to the next message in the conversation, and so on. Pressing <b>p</b> will take you to the previous message in the conversation.</li>
 <li>When a message is focused, hit the <b>o</b> (or <b>enter</b>) key to open or close a message.</li>
 <li>To go back to the message list, hit <b>u</b>.</li>
-<li>If you want to hide a message (before printing the conversation, for instance) just focus the message and hit <b>h</b>.</li>
-<li>If you want to detach the conversation into a separate tab, click the "plus" button (to open the thread in a new tab) while holding <b>shift</b></li>
-<li>*new in 1.2* 'a', 'r', and 'f' have the Gmail meaning, that is to say, "reply to all", "reply", "forward"</li>
-<li>*new in 1.2* '#' and 'e' have the Gmail meaning, that is to say, "delete all" and "archive all". *Beware*, unlike the "A" command from the message list, this will archive all messages in the conversation, not only the messages in the message list above.</li>
+<li>When a message is focused, Ctrl/Cmd-R, Ctrl/Cmd-Shift-R, Ctrl/Cmd-L have the standard Thunderbird meaning, which means Reply, Reply All, and Forward</li>
+<li>A has the standard Thunderbird meaning, which means "Archive". <b>Beware</b>, if the conversation has focus, this will operate on all the messages in the conversation, including those which are in other folders!</li>
+<li># will delete all messages in the conversation. <b>Beware</b>, if the conversation has focus, this will operate on all the messages in the conversation, including those which are in other folders!</li>
 </ul>
