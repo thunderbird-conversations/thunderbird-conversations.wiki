@@ -1,10 +1,10 @@
-<h1>Welcome to the GMail Conversation View wiki !</h1>
+<h1>Thunderbird Conversations</h1>
 
-If you're new to this extension, you might take the [[Tour]]. If you have a problem, please check the [[FAQ]] before reporting an issue. You might want to see [[Displaying your own messages in the Inbox]].
+Thunderbird Conversations is a Thunderbird extension which, as the name implies, enables a conversation view in your Thunderbird. Notable features include:
+- a regular conversation view that fetches messages from all folders, and behaves just like Gmail's
+- integration with <a href="https://addons.mozilla.org/en-US/thunderbird/addon/211329/">Thunderbird Contacts</a>: participants have tooltips in the conversation, and you can view their avatars and profiles from Facebook, Twitter...
+- a quick reply feature, with autocomplete, that allows you to reply to a thread in a snap,
+- and a few other bonus features.
 
-<h1>Recommended settings</h1>
-
-- Enable the threaded view in your Inbox (see [[Getting started]])
-- Use a Gmail-style Inbox by [[Displaying your own messages in the Inbox]]
-- [[Don't expand threads by default]]
-- [[Let Gmail Conversation View mark the threads as read]]
+You might want to check the [[FAQ]] before reporting an issue. The following reference pages are available on this wiki:
+- [[Keyboard shortcuts]]
