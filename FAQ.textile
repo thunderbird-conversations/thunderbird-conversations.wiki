@@ -1,17 +1,8 @@
 <ul>
-<li>How do I use this extension?
-See [[Tour]] for more details.
-*In a nutshell*: just enable the threaded view in your Inbox (usually by clicking on the first column header). The semantic is as follows :
-<ul><li>if you select a collapsed thread, that means you want to see the full conversation
-</li><li>if you have an expanded thread, that means you want to see the individual messages
-</li><li>if there is no thread, automatically fetch the conversation (can be disabled through the options, on by default) if there is one when you select a single message
-</li><li>if you want to see the conversation without collapsing the thread, add the button to the main toolbar that allows you to trigger the conversation view manually (or install <a href="https://addons.mozilla.org/en-US/thunderbird/addon/13564">CompactHeader</a> and add the even smaller button to the mail toolbar).</li></ul>
-</li><li>I cannot click the small paperclip icon to display attachments!
-The paperclip icon is only meant to indicate that there is an attachment. More generally, the goal of GMail Conversation View is not to be a full replacement for viewing messages. Rather, it's intended to give a quick, simple view of a conversation. For more complex operations, including dealing with attachments, you are expected to click the sender's name to get to the traditional "single message" view.
-</li><li>Why does the blue header flicker when I scroll messages?
-That's <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=540911">bug 540911</a>. Disable HTML messages in the options if you can't stand it or vote on bugzilla and wait for it to be fixed.
+<li>Your addon is not compatible with Thunderbird 3.1! How come?
+I went great lengths to modify Thunderbird so that it offers better support for my extension. Most of the modifications I did were not enabled in Thunderbird 3.1 because it was too risky, so the only Thunderbird version that has the right features for my extension is Thunderbird 3.3
 </li><li>I just sent a message, why isn't it displayed in the conversation ?
-That's <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=534449">bug 534449</a>. Open the Sent folder and let Thunderbird index messages.
+That's <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=534449">bug 534449</a>. Open the Sent folder and let Thunderbird index messages. Thunderbird 3.3 improved the issue vastly but we're still not quite there. We might workaround this in future releases.
 </li><li>Your add-on doesn't work with newsgroups. Why?
 That's <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=478167">bug 478167</a>. Basically, Thunderbird doesn't have a suitable representation of newsgroups messages. So until the bug is fixed, there's really nothing I can do.
 </li><li>Your add-on doesn't work with RSS feed items. Why?
@@ -21,13 +12,5 @@ If <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=80713">bug 80713</a> wa
 </li><li>I uninstalled the addon but it keeps working.
 If you're seeing something that looks like below:
 !http://jonathan.xulforum.org/files/tour11.png!
-Then <b>this is normal</b>, this is <b>standard Thunderbird code</b>, not my extension. This feature was introduced in Thunderbird 3.x, my extension works on top of it and enhances this thread summary by allowing you to do much more. To disable this view, please click the circled button in the first screenshot in [[Getting Started]].
-</li><li>I really don't like these thread summaries! I want the default Thunderbird 2.0.0.x behavior.
-Ok, try setting <code>mail.operate_on_msgs_in_collapsed_threads</code> to false.
-</li><li>There's nothing displayed in the conversation / messages are missing / I get the "GMail Conversation View cannot work" error message
-<ul><li>Please verify you didn't disable the "global database indexing" feature (Edit > Preferences (or Tools > Options) > Advanced > General).
-</li><li>Check for any error messages in Tools > Error Console and wait for Thunderbird to index all the messages (see Tools > Activity Manager).
-</li><li>Please make sure you're using <a href="http://jonathan.xulforum.org/files/gcv-nightlies/">the latest version</a>: your issue might already be fixed!
-</li><li>If none of this helps, please install "GlodaQuilla":https://addons.mozilla.org/en-US/thunderbird/addon/9873 and enable the extra columns in the message list. If the messages fail to get a GlodaId, this means that your global indexer is not working properly. Please right-click on the concerned folder in the folder list, then in the "Properties" dialog, click "Rebuild index".
-</li><li>If you still haven't spotted anything, it's time to debug. Go to Tools > Options (or Edit > Preferences) > Advanced > General > Config Editor. Acknowledge the warning, then right-click in the options list, select New > Boolean. Input "browser.dom.window.dump.enabled" (without quotes) as the preference name and set it to true. If you are on a Mac or on Linux, the next step is to launch Thunderbird from a terminal. If you are on Windows, this can usually be achieved by editing the desktop shortcut and adding "-console" (without the quotes) at the end of the line that looks like "C:\Program Files\Mozilla Thunderbird\thunderbird.exe". Launch Thunderbird, copy/paste anything that appears in the console, and create a new "issue":http://github.com/protz/GMail-Conversation-View/issues . Thanks for your time and your involvement!
-</li></ul></li></ul>
+Then <b>this is normal</b>, this is <b>standard Thunderbird code</b>, not my extension. This feature was introduced in Thunderbird 3.x, my extension works on top of it and enhances this thread summary by allowing you to do much more. You might want to hit View > Sort By > Unthreaded to get rid of this.
+</li></ul>
