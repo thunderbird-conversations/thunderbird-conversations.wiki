@@ -1,4 +1,4 @@
-As of 2010-03-29, nightly builds have keyboard navigation enabled.
+As of 2010-03-29, nightly builds have keyboard navigation enabled. Keyboard shortcuts have been <b>updated after 2.0alpha1</b> to make them consistent with Thunderbird keyboard shortcuts. This also prevents conflicts with other extensions that would bind unused Thunderbird keys.
 
 !http://jonathan.xulforum.org/files/tour9.png!
 
@@ -6,10 +6,10 @@ The grey outline will tell you which message currently has focus.
 
 <ul>
 <li><b>tab</b> will jump from the message list to the first message in the conversation.</li>
-<li>Pressing <b>n</b> will take you to the next message in the conversation, and so on. Pressing <b>p</b> will take you to the previous message in the conversation.</li>
+<li>Pressing <b>f</b> (previously <b>n</b>) will take you to the next message in the conversation, and so on. Pressing <b>b</b> (previously <b>p</b>) will take you to the previous message in the conversation.</li>
 <li>When a message is focused, hit the <b>o</b> (or <b>enter</b>) key to open or close a message.</li>
 <li>To go back to the message list, hit <b>u</b>.</li>
 <li>When a message is focused, <b>Ctrl/Cmd-R, Ctrl/Cmd-Shift-R, Ctrl/Cmd-L</b> have the standard Thunderbird meaning, which means Reply, Reply All, and Forward</li>
 <li><b>A</b> has the standard Thunderbird meaning, which means "Archive". <b>Beware</b>, if the conversation has focus, this will operate on all the messages in the conversation, including those which are in other folders!</li>
-<li><b>#</b> will delete all messages in the conversation. <b>Beware</b>, if the conversation has focus, this will operate on all the messages in the conversation, including those which are in other folders!</li>
+<li><b>del</b> (formerly <b>#</b>) will delete all messages in the conversation. <b>Beware</b>, if the conversation has focus, this will operate on all the messages in the conversation, including those which are in other folders!</li>
 </ul>
