@@ -12,4 +12,6 @@ The grey outline will tell you which message currently has focus.
 <li>When a message is focused, <b>Ctrl/Cmd-R, Ctrl/Cmd-Shift-R, Ctrl/Cmd-L</b> have the standard Thunderbird meaning, which means Reply, Reply All, and Forward</li>
 <li><b>A</b> has the standard Thunderbird meaning, which means "Archive". <b>Beware</b>, if the conversation has focus, this will operate on all the messages in the conversation, including those which are in other folders!</li>
 <li><b>del</b> (formerly <b>#</b>) will delete all messages in the conversation. <b>Beware</b>, if the conversation has focus, this will operate on all the messages in the conversation, including those which are in other folders!</li>
+<li><b>Ctrl/Cmd-Enter</b> when the quick reply is focused will send the message</li>
+<li><b>Ctrl/Cmd-Shift-Enter</b> when the quick reply is focused will send & archive the message</li>
 </ul>
