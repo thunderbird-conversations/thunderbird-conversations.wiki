@@ -46,3 +46,7 @@ The following are impossible:
 * manually marking which messages belong to a common thread,
 * fixing the `Reply-To:` of a message which was sent to you,
 * basically anything that implies modifying messages you've already received.
+
+## Gmail!
+
+Gmail has a very powerful threading algorithm that mixes headers analysis, subject analysis, **and** content analysis. So it does work better than Thunderbird's threading algorithm. Feel free to start hacking on Thunderbird to improve is threading analysis!
