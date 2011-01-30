@@ -40,3 +40,9 @@ To enable this behavior, change the hidden pref `mail.thread_without_re` from `f
 # Why does not Thunderbird Conversations do XXX?
 
 Well Thunderbird Conversations is built inside Thunderbird, so it can't really do more than what Thunderbird's doing already. If you tweak hidden prefs, Thunderbird Conversations will do its best to be compatible, but for ill-formed conversations (i.e. those which do not have correct headers), it will fail to find related messages in other folders. Thunderbird Conversations will continue to work just fine with well-formed conversations.
+
+The following are impossible:
+
+* manually marking which messages belong to a common thread,
+* fixing the `Reply-To:` of a message which was sent to you,
+* basically anything that implies modifying messages you've already received.
