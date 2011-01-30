@@ -1,6 +1,7 @@
 If you're here, you probably posted a feature request or complained about strange threading with Thunderbird Conversations. This page attempts to summarize what "threading" is, and tries to clear a few misconceptions. This is basically a sum-up of the two links below in a version hopefully understandable by users (unlike the two links, which are mainly aimed at developers).
 
 Some references are:
+
 * https://wiki.mozilla.org/MailNews:Message_Threading
 * http://www.jwz.org/doc/threading.html
 
