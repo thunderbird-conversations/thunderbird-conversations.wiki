@@ -47,6 +47,10 @@ The following are impossible:
 * fixing the `Reply-To:` of a message which was sent to you,
 * basically anything that implies modifying messages you've already received.
 
+## Unrelated threads are grouped together!
+
+Someone was lazy, and instead of composing a new message, just hit "Reply All", and changed the subject. You need to educate these people and tell them not to use reply all when they intend to start a new thread.
+
 ## Gmail!
 
 Gmail has a very powerful threading algorithm that mixes headers analysis, subject analysis, **and** content analysis. So it does work better than Thunderbird's threading algorithm. Feel free to start hacking on Thunderbird to improve is threading analysis!
