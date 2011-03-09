@@ -6,6 +6,8 @@ Thunderbird Conversations is a Thunderbird extension which, as the name implies,
 - a quick reply feature, with autocomplete, that allows you to reply to a thread in a snap,
 - and a few other bonus features.
 
+Are you a user? <b>Would you like to share some feedback?</b> Head over to our <b><a href="https://groups.google.com/forum/#!topic/mozilla-labs/Jx8CxMvAoVk">Google Groups thread</a></b>!
+
 You might want to check the [[FAQ]] before reporting an issue. The following reference pages are available on this wiki:
 - [[Keyboard shortcuts]]
 - [[What is threading]]
