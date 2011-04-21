@@ -1,6 +1,6 @@
 <ul>
 <li>Your addon is not compatible with Thunderbird 3.1! How come?
-I went great lengths to modify Thunderbird so that it offers better support for my extension. Most of the modifications I did were not enabled in Thunderbird 3.1 because it was too risky, so the only Thunderbird version that has the right features for my extension is Thunderbird 3.3
+I went great lengths to modify Thunderbird so that it offers better support for my extension. Most of the modifications I did were not enabled in Thunderbird 3.1 because it was too risky, so the only Thunderbird version that has the right features for my extension is Thunderbird 3.3 You can download Thunderbird 3.3 from <a href="http://www.mozillamessaging.com/en-US/thunderbird/early_releases/downloads/">the official Mozilla Messaging website</a>.
 </li><li>I just sent a message, why isn't it displayed in the conversation ?
 That's <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=534449">bug 534449</a>. Open the Sent folder and let Thunderbird index messages. Thunderbird 3.3 improved the issue vastly but we're still not quite there. We might workaround this in future releases.
 </li><li>Your add-on doesn't thread my messages correctly!
