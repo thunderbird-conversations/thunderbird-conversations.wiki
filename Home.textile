@@ -8,10 +8,8 @@ Thunderbird Conversations is a Thunderbird extension which, as the name implies,
 
 Are you a user? <b>Would you like to share some feedback?</b> Head over to our <b><a href="https://groups.google.com/forum/#!topic/mozilla-labs/Jx8CxMvAoVk">Google Groups thread</a></b>!
 
-Documentation is available in the <a href="http://flossmanuals.net/thunderbird/_v/1.0/thunderbird-conversations/">Thunderbird FLOSS manual (preliminary version)</a>. It supersedes the reference pages listed below.
+Documentation is available in the <a href="http://flossmanuals.net/thunderbird/_v/1.0/thunderbird-conversations/">Thunderbird FLOSS manual (preliminary version)</a>.
 
-You might want to check the [[FAQ]] before reporting an issue. The following (old) reference pages are available on this wiki:
-- [[Keyboard shortcuts]]
-- [[What is threading]]
+You might want to check the [[FAQ]] before reporting an issue.
 
 This is the developer portal. The stable version of this addon is available <a href="https://addons.mozilla.org/en-US/thunderbird/addon/54035">on addons.mozilla.org</a>. I regularly upload development builds on <a href="http://jonathan.xulforum.org/files/gcv-nightlies/">my personal website</a>. Hit the "Issues" link above if you want to report a bug.
