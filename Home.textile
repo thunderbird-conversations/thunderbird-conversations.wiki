@@ -10,6 +10,6 @@ Are you a user? <b>Would you like to share some feedback?</b> Head over to our <
 
 Documentation is available in the <a href="http://flossmanuals.net/thunderbird/_v/1.0/thunderbird-conversations/">Thunderbird FLOSS manual (preliminary version)</a>.
 
-You might want to check the [[FAQ]] before reporting an issue.
+You might want to check the [[FAQ]] before reporting an issue. **Looking for Bugzilla + Conversations instructions? Read [[BzConversations]].**
 
 This is the developer portal. The stable version of this addon is available <a href="https://addons.mozilla.org/en-US/thunderbird/addon/54035">on addons.mozilla.org</a>. I regularly upload development builds on <a href="http://jonathan.xulforum.org/files/gcv-nightlies/">my personal website</a>. Hit the "Issues" link above if you want to report a bug.
