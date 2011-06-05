@@ -4,10 +4,7 @@ As an avid Bugzilla user, I've baked in some goodness when dealing with bugmail 
 * the snippets are meaningful; they will show "Changed: CC; Status: NEW => ASSIGNED" for instance
 * you can actually reply to a bugmail thread and **this will comment on the bug**. How awesome is that?
 
-The last point relies heavily on [BzAPI, the bugzilla REST API](https://wiki.mozilla.org/index.php?title=Bugzilla:REST_API:HowTo&oldid=281685). In order for this to work, you must:
+The last point relies heavily on [BzAPI, the bugzilla REST API](https://wiki.mozilla.org/index.php?title=Bugzilla:REST_API:HowTo&oldid=281685). In order for this to work, you must be on a Bugzilla instance that has a BzAPI enabled. We have a list of Bugzilla instances and the corresponding URLs for BzAPIs.
 
-* be reading bugmail from a know bugzilla setup: I maintain a list of bugzilla setups in my source code, so that I know where the BzAPI is. For instance, I know that the BzAPI for bugmail coming from http://bugzilla.mozilla.org lies at     "https://api-dev.bugzilla.mozilla.org/0.9/". If yours is not included, just send me an email.
-* be logged in **within Thunderbird** on the main Bugzilla website (in our example that would be https://bugzilla.mozilla.org). In order to achieve this, please close any Error Console. Then, in the menus, do Tools > Error console. Paste the following snippet where you replaced https://bugzilla.mozilla.org with the address of your bugzilla instance. Hit enter. Log in. Voilà, you're done.
-
-    top.opener.document.getElementById("tabmail").openTab("contentTab", { contentPage: "https://bugzilla.mozilla.org" });
-
+* If you get the "please login to this Bugzilla..." link below the quick reply, this means we're aware of a BzAPI for the Bugzilla instance which generated the bugmail. Just click on it and login on the website.
+* If you have no such message, this means we don't know if there's a corresponding BzAPI for this Bugzilla. I maintain a list of Bugzilla setups in my source code, so that I know where the BzAPI is. For instance, I know that the BzAPI for bugmail coming from http://bugzilla.mozilla.org lies at "https://api-dev.bugzilla.mozilla.org/0.9/". You need to find out if the Bugzilla that sent the email has a BzAPI, and what the URL is. You can then email it to me.
