@@ -1,6 +1,6 @@
 <ul>
 <li>*Font inconsistencies / small fonts / font issues*
-Please see the <a href="https://groups.google.com/d/topic/mozilla-labs/esb0LwLwQZo/discussion">google groups thread</a> about that particular problem. Long story short: message body sizes are scaled down by 75%, you disable this by setting the hidden pref @conversations.tweak_bodies@ to false (2.0.3 onwards).
+See [[Fonts]]
 </li><li>*Your addon is not compatible with Thunderbird 3.1! How come?*
 I went great lengths to modify Thunderbird so that it offers better support for my extension. Most of the modifications I did were not enabled in Thunderbird 3.1 because it was too risky, so the only Thunderbird version that has the right features for my extension is Thunderbird 3.3 You can download Thunderbird 3.3 from <a href="http://www.mozillamessaging.com/en-US/thunderbird/early_releases/downloads/">the official Mozilla Messaging website</a>.
 </li><li>*Attachments are not displayed.*
