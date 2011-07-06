@@ -5,8 +5,10 @@ See [[Fonts]]
 I went great lengths to modify Thunderbird so that it offers better support for my extension. Most of the modifications I did were not enabled in Thunderbird 3.1 because it was too risky, so the only Thunderbird version that has the right features for my extension is Thunderbird 3.3 You can download Thunderbird 3.3 from <a href="http://www.mozillamessaging.com/en-US/thunderbird/early_releases/downloads/">the official Mozilla Messaging website</a>.
 </li><li>*Attachments are not displayed.*
 Close Thunderbird, delete the file @global-messages-db.sqlite@ in your <a href="http://kb.mozillazine.org/Profile_folder_-_Thunderbird">Profile folder</a>, and start Thunderbird.
-</li><li>*Your add-on doesn't thread my messages correctly!*
-See [[What is threading]].
+</li><li>*Your add-on doesn't thread my messages correctly! / Unrelated messages in the same conversation*
+See [[What is threading]] + maybe <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=646225">bug 646225</a>.
+</li><li>*Some messages came back in my inbox / too many messages in my unified inbox / messages I archived are back in the unified inbox*
+Thunderbird Conversations changes the behavior of the Unified Inbox so that it also displays messages from all of your sent folders. This makes it more consistent with a conversation-oriented Thunderbird. This means if you archived threads, only the messages you received have been archived, and after the customization, those threads (i.e. the messages you sent) are back. The good news is it's easily customizable: right-click on the unified inbox, then Properties > Choose, and uncheck the sent folders.
 </li><li>*Your add-on doesn't work with newsgroups. Why?*
 That's <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=478167">bug 478167</a>. Basically, Thunderbird doesn't have a suitable representation of newsgroups messages. So until the bug is fixed, there's really nothing I can do.
 </li><li>*Your add-on doesn't work with RSS feed items. Why?*
