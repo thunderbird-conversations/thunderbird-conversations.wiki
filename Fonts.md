@@ -50,7 +50,7 @@ Users who tweak their fonts will have trouble enjoying the conversation view. If
 
 With these two options most users should be happy. Unhappy users are encouraged to submit a patch and offer constructive solutions.
 
-## Why don't you...
+## Mini-FAQ
 
-+ *change the default font to 12px at startup?* Because users would be even angrier if I tweaked their favourite pref.
-+ *change the design so that it uses 16px fonts?* Be my guest, I'd be more than happy to have someone refresh the design. I'm no designer, so I can't do it. As I said, the design looks ugly with 16px fonts.
++ *Why don't I change the default font to 12px at startup?* Because users would be even angrier if I tweaked their favourite pref.
++ *Why don't I change the design so that it uses 16px fonts?* Be my guest, I'd be more than happy to have someone refresh the design. I'm no designer, so I can't do it. As I said, the design looks ugly with 16px fonts.
