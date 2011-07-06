@@ -8,7 +8,7 @@ Thunderbird Conversations is a Thunderbird extension which, as the name implies,
 
 Are you a user? <b>Would you like to share some feedback?</b> Head over to our <b><a href="https://groups.google.com/forum/#!topic/mozilla-labs/Jx8CxMvAoVk">Google Groups thread</a></b>!
 
-Documentation is available in the <a href="http://www.xulforum.org/gcvman.html">Thunderbird FLOSS manual (backup version)</a>. There a <a href="http://fr.flossmanuals.net/Thunderbird/Conversations">French version available</a>.
+Documentation is available in the <a href="http://en.flossmanuals.net/thunderbird/thunderbird-conversations/">Thunderbird FLOSS manual</a>. There a <a href="http://fr.flossmanuals.net/Thunderbird/Conversations">French version available</a>.
 
 You might want to check the [[FAQ]] before reporting an issue. **Looking for Bugzilla + Conversations instructions? Read [[BzConversations]].**
 
