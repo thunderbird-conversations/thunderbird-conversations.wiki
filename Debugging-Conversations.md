@@ -1,0 +1,1 @@
+In the Preferences (`Tools > Options`, `Edit > Preferences` or `Thunderbird > Preferences`), hit `Advanced > General > Config Editor`. There, set `conversations.logging_enabled` to true. Restart Thunderbird. Copy/paste any relevant errors that appear in `Tools > Error Console`.
