@@ -10,6 +10,8 @@ Thunderbird Conversations is a Thunderbird extension which, as the name implies,
 
 <b>Documentation</b> is available in the <a href="http://en.flossmanuals.net/thunderbird/thunderbird-conversations/">Thunderbird FLOSS manual</a>. There is a <a href="http://fr.flossmanuals.net/Thunderbird/Conversations">French version available</a>.
 
+<b>Are you having troubles integrating Thunderbird Conversations with another extension?</b> There's a Wiki page for <a href="https://github.com/protz/GMail-Conversation-View/wiki/IncompatibleAddons">Incompatible Addons</a>. Please add your own experiences, it is a wiki!
+
 Looking for Bugzilla + Conversations instructions? Read [[BzConversations]].
 
 This is the developer portal. The stable version of this addon is available <a href="https://addons.mozilla.org/en-US/thunderbird/addon/54035">on addons.mozilla.org</a>. I regularly upload development builds on <a href="http://jonathan.xulforum.org/files/gcv-nightlies/">my personal website</a>. Hit the "Issues" link above if you want to report a bug.
