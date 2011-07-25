@@ -34,3 +34,11 @@ The canned response in not inserted into the reply.
 
 ### Link to Quicktext bug
 http://extensions.hesslow.se/forum/thread/501/
+
+
+
+## New addon template
+### Description of addon
+### Description of incompatibility
+### To reproduce
+### Link to bug filed at the addon's issue tracker.
