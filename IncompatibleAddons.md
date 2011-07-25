@@ -18,3 +18,19 @@ It can be seen that the original To address is now in the CC field, and the To f
 
 ### Link to Virtual Identity bug
 https://www.absorb.it/virtual-id/ticket/333
+
+## Quicktext
+### Description of Quicktext
+The extension Quicktext has a feature that lets users enter "canned responses" on a keyboard shortcut. 
+
+### Description of incompatibility
+Currently, the Quicktext shortcuts do not work in the quickreply view. Please add support for this. Thank you!
+
+### To reproduce
+1) In Quicktext assign a canned response to a keyboard shortcut
+2) In quickreply view, press the keyboard shortcut
+
+The canned response in not inserted into the reply.
+
+### Link to Quicktext bug
+http://extensions.hesslow.se/forum/thread/501/
