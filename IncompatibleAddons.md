@@ -11,7 +11,9 @@ Thunderbird Conversations does not support the use of Virtual Identity for repli
 
 ### To reproduce
 1) Install both Virtual Identity and Thunderbird Conversations.
+  
 2) Receive and email addressed to an address for which you do not have an Identity configured.
+  
 3) Click Reply
 
 It can be seen that the original To address is now in the CC field, and the To field is set to a configured identity.
@@ -28,6 +30,7 @@ Currently, the Quicktext shortcuts do not work in the quickreply view. Please ad
 
 ### To reproduce
 1) In Quicktext assign a canned response to a keyboard shortcut
+  
 2) In quickreply view, press the keyboard shortcut
 
 The canned response in not inserted into the reply.
@@ -45,7 +48,9 @@ In Muttator and Teledactyl with Conversations the "scroll message pane" and "ope
 
 ### To reproduce
 1) Select a message.
+  
 2) Press "i" or "m" to switch focus to the message pane.
+  
 3) Press "j" to scroll down, and "f" to open a link.
 Notice that neither "j" nor "f" work.
 
@@ -60,6 +65,8 @@ http://code.google.com/p/dactyl/issues/detail?id=608
 ### Description of incompatibility
 ### To reproduce
 1)
+  
 2)
+  
 3)
 ### Link to bug filed at the addon's issue tracker.
