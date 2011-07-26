@@ -36,9 +36,30 @@ The canned response in not inserted into the reply.
 http://extensions.hesslow.se/forum/thread/501/
 
 
+## Muttator / Teledactyl
+### Description of Muttator and Teledactyl
+Muttator (and it's fork Teledactyl) is an addon for Thunderbird which adds keyboard control to most Thunderbird interface items in a manner similar to the VIM text editor. Especially useful is the ability to select messages and scroll from the home row of the keyboard.
+
+### Description of incompatibility
+In Muttator and Teledactyl with Conversations the "scroll message pane" and "open links" features do not work.
+
+### To reproduce
+1) Select a message.
+2) Press "i" or "m" to switch focus to the message pane.
+3) Press "j" to scroll down, and "f" to open a link.
+Notice that neither "j" nor "f" work.
+
+### Link to bug filed at the Muttator issue tracker.
+http://code.google.com/p/vimperator-labs/issues/detail?id=617
+### Link to bug filed at the Teledactyl issue tracker.
+http://code.google.com/p/dactyl/issues/detail?id=608
+
 
 ## New addon template
 ### Description of addon
 ### Description of incompatibility
 ### To reproduce
+1)
+2)
+3)
 ### Link to bug filed at the addon's issue tracker.
