@@ -12,6 +12,8 @@ Thunderbird Conversations is a Thunderbird extension which, as the name implies,
 
 <b>Are you having troubles integrating Thunderbird Conversations with another extension?</b> There's a Wiki page for <a href="https://github.com/protz/GMail-Conversation-View/wiki/IncompatibleAddons">Incompatible Addons</a>. Please add your own experiences, it is a wiki!
 
+In addition to threading enhancements, Thunderbird Conversations adds many features to Thunderbird, obsoleting several other addons. Here is a list of<a href="https://github.com/protz/GMail-Conversation-View/wiki/Addons-that-Thunderbird-Conversations-replaces">Addons that Thunderbird Conversations replaces</a>.
+
 Looking for Bugzilla + Conversations instructions? Read [[BzConversations]].
 
 This is the developer portal. The stable version of this addon is available <a href="https://addons.mozilla.org/en-US/thunderbird/addon/54035">on addons.mozilla.org</a>. I regularly upload development builds on <a href="http://jonathan.xulforum.org/files/gcv-nightlies/">my personal website</a>. Hit the "Issues" link above if you want to report a bug.
