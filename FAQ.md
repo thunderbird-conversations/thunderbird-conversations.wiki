@@ -1,7 +1,7 @@
 + **Font inconsistencies / small fonts / font issues**  
 See [[Fonts]]
 + **Your addon is not compatible with Thunderbird 3.1! How come?**  
-I went great lengths to modify Thunderbird so that it offers better support for my extension. Most of the modifications I did were not enabled in Thunderbird 3.1 because it was too risky, so the only Thunderbird version that has the right features for my extension is Thunderbird 3.3 You can download Thunderbird 3.3 from <a href="http://www.mozillamessaging.com/en-US/thunderbird/early_releases/downloads/">the official Mozilla Messaging website</a>.
+I went great lengths to modify Thunderbird so that it offers better support for my extension. Most of the modifications I did were not enabled in Thunderbird 3.1 because it was too risky, so the only Thunderbird versions that have the right features for my extension are Thunderbird 3.3 and up. You can download a compatible Thunderbird version from <a href="http://www.mozillamessaging.com/en-US/thunderbird/">the official Mozilla Messaging website</a>.
 + **Attachments are not displayed.**  
 Close Thunderbird, delete the file `global-messages-db.sqlite` in your [Profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird), and start Thunderbird.
 + **Your add-on doesn't thread my messages correctly! / Unrelated messages in the same conversation**  
