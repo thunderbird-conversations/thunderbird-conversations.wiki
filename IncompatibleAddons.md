@@ -10,10 +10,8 @@ irtual Identity allows users to use a catchall email address at his own domain, 
 Thunderbird Conversations does not support the use of Virtual Identity for replies, in either the quickreply interface or when opening the reply in a Compose window. In both cases, the To address of the original message is put in a CC field of the reply. Please integrate support for Virtual Identity in Conversation View.
 
 ### To reproduce
-1) Install both Virtual Identity and Thunderbird Conversations.
-  
-2) Receive and email addressed to an address for which you do not have an Identity configured.
-  
+1) Install both Virtual Identity and Thunderbird Conversations.  
+2) Receive and email addressed to an address for which you do not have an Identity configured.  
 3) Click Reply
 
 It can be seen that the original To address is now in the CC field, and the To field is set to a configured identity.
@@ -29,10 +27,8 @@ The extension Quicktext has a feature that lets users enter "canned responses" o
 Currently, the Quicktext shortcuts do not work in the quickreply view. Please add support for this. Thank you!
 
 ### To reproduce
-1) In Quicktext assign a canned response to a keyboard shortcut
-  
+1) In Quicktext assign a canned response to a keyboard shortcut  
 2) In quickreply view, press the keyboard shortcut
-
 The canned response in not inserted into the reply.
 
 ### Link to Quicktext bug
@@ -47,10 +43,8 @@ Muttator (and it's fork Teledactyl) is an addon for Thunderbird which adds keybo
 In Muttator and Teledactyl with Conversations the "scroll message pane" and "open links" features do not work.
 
 ### To reproduce
-1) Select a message.
-  
-2) Press "i" or "m" to switch focus to the message pane.
-  
+1) Select a message.  
+2) Press "i" or "m" to switch focus to the message pane.  
 3) Press "j" to scroll down, and "f" to open a link.
 Notice that neither "j" nor "f" work.
 
@@ -64,9 +58,7 @@ http://code.google.com/p/dactyl/issues/detail?id=608
 ### Description of addon
 ### Description of incompatibility
 ### To reproduce
-1)
-  
-2)
-  
+1)   
+2)   
 3)
 ### Link to bug filed at the addon's issue tracker.
