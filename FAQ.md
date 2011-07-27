@@ -1,7 +1,7 @@
 + **Font inconsistencies / small fonts / font issues**  
 See [[Fonts]]
 + **Your addon is not compatible with Thunderbird 3.1! How come?**  
-I went great lengths to modify Thunderbird so that it offers better support for my extension. Most of the modifications I did were not enabled in Thunderbird 3.1 because it was too risky, so the only Thunderbird versions that have the right features for my extension are Thunderbird 3.3 and up. You can download a compatible Thunderbird version from <a href="http://www.mozillamessaging.com/en-US/thunderbird/">the official Mozilla Messaging website</a>.
+I went great lengths to modify Thunderbird so that it offers better support for my extension. Most of the modifications I did were not enabled in Thunderbird 3.1 because it was too risky, so the only Thunderbird versions that have the right features for my extension are Thunderbird 5.0 and up. You can download a compatible Thunderbird version from <a href="http://www.mozillamessaging.com/en-US/thunderbird/">the official Mozilla Messaging website</a>.
 + **Attachments are not displayed.**  
 Close Thunderbird, delete the file `global-messages-db.sqlite` in your [Profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird), and start Thunderbird.
 + **Your add-on doesn't thread my messages correctly! / Unrelated messages in the same conversation**  
@@ -10,6 +10,8 @@ See [[What is threading]] + maybe [bug 646225](https://bugzilla.mozilla.org/show
 Thunderbird Conversations changes the behavior of the Unified Inbox so that it also displays messages from all of your sent folders. This makes it more consistent with a conversation-oriented Thunderbird. This means if you archived threads, only the messages you received have been archived, and after the customization, those threads (i.e. the messages you sent) are back. The good news is it's easily customizable: right-click on the unified inbox, then Properties > Choose, and uncheck the sent folders.
 + **I don't like the unified inbox**  
 In the menus, `View > Folders > All`
++ **I want the reply to be above/below quoted text**  
+See [the SuMo page on account preferences](https://support.mozillamessaging.com/en-US/kb/reply-above-or-below-quoted-text)
 + **Your add-on doesn't work with newsgroups. Why?**  
 That's [bug 478167](https://bugzilla.mozilla.org/show_bug.cgi?id=478167). Basically, Thunderbird doesn't have a suitable representation of newsgroups messages. So until the bug is fixed, there's really nothing I can do.
 + **Your add-on doesn't work with RSS feed items. Why?**  
