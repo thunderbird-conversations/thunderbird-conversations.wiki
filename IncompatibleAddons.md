@@ -4,7 +4,7 @@ This page should document problems arising with the usage of Thunderbird Convers
 
 ## Virtual Identity
 ### Description of Virtual Identity
-irtual Identity allows users to use a catchall email address at his own domain, and assign a custom email address to each contact. Among the extension's features is that when replying to a message the From field of the reply will be set to the value of the To field of the original message.
+Virtual Identity allows users to use a catchall email address at his own domain, and assign a custom email address to each contact. Among the extension's features is that when replying to a message the From field of the reply will be set to the value of the To field of the original message.
 
 ### Description of incompatibility
 Thunderbird Conversations does not support the use of Virtual Identity for replies, in either the quickreply interface or when opening the reply in a Compose window. In both cases, the To address of the original message is put in a CC field of the reply. Please integrate support for Virtual Identity in Conversation View.
