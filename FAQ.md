@@ -3,7 +3,8 @@ See [[Fonts]]
 + **Your addon is not compatible with Thunderbird 3.1! How come?**  
 I went great lengths to modify Thunderbird so that it offers better support for my extension. Most of the modifications I did were not enabled in Thunderbird 3.1 because it was too risky, so the only Thunderbird versions that have the right features for my extension are Thunderbird 5.0 and up. You can download a compatible Thunderbird version from <a href="http://www.mozillamessaging.com/en-US/thunderbird/">the official Mozilla Messaging website</a>.
 + **Attachments are not displayed.**  
-Close Thunderbird, delete the file `global-messages-db.sqlite` in your [Profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird), and start Thunderbird.
+Close Thunderbird, delete the file `global-messages-db.sqlite` in your [Profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird), and start Thunderbird.  
+*Edit 20110729:* until version 2.0.8, there were two bugs related to attachments, please make sure you're running the latest version of the addon.
 + **Your add-on doesn't thread my messages correctly! / Unrelated messages in the same conversation**  
 See [[What is threading]] + maybe [bug 646225](https://bugzilla.mozilla.org/show_bug.cgi?id=646225).
 + **Some messages came back in my inbox / too many messages in my unified inbox / messages I archived are back in the unified inbox**  
