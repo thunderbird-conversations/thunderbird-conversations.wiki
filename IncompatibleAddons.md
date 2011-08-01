@@ -53,6 +53,32 @@ http://code.google.com/p/vimperator-labs/issues/detail?id=617
 ### Link to bug filed at the Teledactyl issue tracker.
 http://code.google.com/p/dactyl/issues/detail?id=608
 
+## Change Quote
+### Description of Change Quote
+CHANGE QUOTE AND REPLY FORMAT (ex changequote): it's an extension that changes the format of reply mails.
+
+### Description of incompatibility
+Addon works inconsistent using conversation reply/reply all/forward options.
+
+### To reproduce
+1) Setup change quote add-on to use custom reply header to smth like this:  
+
+"  
+Thanks in advance,  
+Alexander  
+  
+-------- Original Message --------  
+From: %%1  
+Sent: %%5  
+To: %%2{{ Cc: %%3}}
+Subject: %%4  
+"   
+2) From conversation view select reply / reply all button at the bottom of message;  
+3) Observe reply header displayed correctly;  
+4) Try to reply to another message from another conversation;  
+
+### Link to bug filed at the change quote issue tracker.
+No issue tracker for the addon was found. Email with issue description was sent to kaosmos@nic-nac-project.org.
 
 ## New addon template
 ### Description of addon
