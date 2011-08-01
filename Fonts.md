@@ -48,7 +48,7 @@ I call that pretty ugly.
 
 ## I like changing my fonts, and I also want Conversations to work
 
-Users who tweak their fonts will have trouble enjoying the conversation view. If you're running Conversations 2.0.x, open Preferences > Advanced > General > Config Editor. If you're running Conversations 2.1.x, open the addon's preferences. Here's what you can do:
+Users who tweak their fonts will have trouble enjoying the conversation view. If you're running Conversations 2.0.x, open Preferences > Advanced > General > Config Editor (see [MozillaZine KB](http://kb.mozillazine.org/Menu_differences_in_Windows,_Linux,_and_Mac) if you don't know how to access your preferences). If you're running Conversations 2.1.x, open the addon's preferences. Here's what you can do:
 
 + disable scaling down of message bodies (pref name: `conversations.tweak_bodies`)
 + disable scaling down of conversation chrome (pref name: `conversations.tweak_chrome`).
