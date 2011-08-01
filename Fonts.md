@@ -50,8 +50,8 @@ I call that pretty ugly.
 
 Users who tweak their fonts will have trouble enjoying the conversation view. If you're running Conversations 2.0.x, open Preferences > Advanced > General > Config Editor. If you're running Conversations 2.1.x, open the addon's preferences. Here's what you can do:
 
-+ disable scaling down of message bodies (pref name: `conversation.tweak_bodies`)
-+ disable scaling down of conversation chrome (pref name: `conversation.tweak_chrome`).
++ disable scaling down of message bodies (pref name: `conversations.tweak_bodies`)
++ disable scaling down of conversation chrome (pref name: `conversations.tweak_chrome`).
 
 With these two options most users should be happy. Unhappy users are encouraged to submit a patch and offer constructive solutions.
 
