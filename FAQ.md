@@ -15,7 +15,7 @@ Any case not covered by the points above should be reported as an issue.
   * S/MIME is not supported [issue 176](https://github.com/protz/GMail-Conversation-View/issues/176), might be fixed when the core fix for issue #337 lands.
 + **Your add-on doesn't thread my messages correctly! / Unrelated messages in the same conversation**  
 See [[What is threading]] + maybe [bug 646225](https://bugzilla.mozilla.org/show_bug.cgi?id=646225).
-+ **Recipients all share the same name**
++ **Recipients all share the same name**  
 Thunderbird Conversations considers that, in a given conversation, all contacts who use the same email address should share the same name. This is also the Gmail behavior. The automated system that's sending threaded emails using the same email address should use a unique hash in the email address to prevent this behavior.
 + **Some messages came back in my inbox / too many messages in my unified inbox / messages I archived are back in the unified inbox**  
 Thunderbird Conversations changes the behavior of the Unified Inbox so that it also displays messages from all of your sent folders. This makes it more consistent with a conversation-oriented Thunderbird. This means if you archived threads, only the messages you received have been archived, and after the customization, those threads (i.e. the messages you sent) are back. The good news is it's easily customizable: right-click on the unified inbox, then Properties > Choose, and uncheck the sent folders.
