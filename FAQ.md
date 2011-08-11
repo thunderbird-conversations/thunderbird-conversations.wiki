@@ -13,6 +13,11 @@ Any case not covered by the points above should be reported as an issue.
   * PGP/MIME is barely supported: [issue 172](https://github.com/protz/GMail-Conversation-View/issues/172), [issue 337](https://github.com/protz/GMail-Conversation-View/issues/337) + you need Conversations 2.1 for Enigmail to be initialized properly in the presence of a PGP/MIME email,
   * Encoding issues have been fixed in 2.0.7 [issue 256](https://github.com/protz/GMail-Conversation-View/issues/256),
   * S/MIME is not supported [issue 176](https://github.com/protz/GMail-Conversation-View/issues/176), might be fixed when the core fix for issue #337 lands.
++ **Feature X from Thunderbird doesn't work in Thunderbird Conversations**  
+Usually, if a feature doesn't work, it's just that Thunderbird has no provisions to interact with the Conversation view, which means I have to fix both Thunderbird and Thunderbird Conversations. Frequently mentioned features:
+  * autoscroll doesn't work [issue 291](https://github.com/protz/GMail-Conversation-View/issues/291)
+  * return receipts are not sent [issue 129](https://github.com/protz/GMail-Conversation-View/issues/129)
+  * quoting only selected text doesn't work [issue 174](https://github.com/protz/GMail-Conversation-View/issues/174)
 + **Your add-on doesn't thread my messages correctly! / Unrelated messages in the same conversation**  
 See [[What is threading]] + maybe [bug 646225](https://bugzilla.mozilla.org/show_bug.cgi?id=646225).
 + **Recipients all share the same name**  
