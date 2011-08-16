@@ -18,6 +18,7 @@ Usually, if a feature doesn't work, it's just that Thunderbird has no provisions
   * autoscroll doesn't work [issue 291](https://github.com/protz/GMail-Conversation-View/issues/291)
   * return receipts are not sent [issue 129](https://github.com/protz/GMail-Conversation-View/issues/129)
   * quoting only selected text doesn't work [issue 174](https://github.com/protz/GMail-Conversation-View/issues/174)
+  * open message in a new window doesn't work, and I don't plan on implementing it.
 + **Your add-on doesn't thread my messages correctly! / Unrelated messages in the same conversation**  
 See [[What is threading]] + maybe [bug 646225](https://bugzilla.mozilla.org/show_bug.cgi?id=646225).
 + **I have a dark theme, the conversation view is horrible**  
