@@ -6,6 +6,7 @@ I went great lengths to modify Thunderbird so that it offers better support for 
   * UUEncoded attachments are not supported, see [issue #362](https://github.com/protz/GMail-Conversation-View/issues/362)
   * Detached attachments are not handled, see [issue #134](https://github.com/protz/GMail-Conversation-View/issues/134).
   * Make sure you're running version 2.0.8 or later. There used to be two attachment-related bugs in the previous versions.
+  * We currently have an issue with empty attachments [issue #375](https://github.com/protz/GMail-Conversation-View/issues/375)
   * If the problem still persists, close Thunderbird, delete the file `global-messages-db.sqlite` in your [Profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird), and restart Thunderbird.
 Any case not covered by the points above should be reported as an issue.
 + **Enigmail, encoding**
