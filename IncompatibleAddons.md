@@ -80,6 +80,19 @@ Subject: %%4
 ### Link to bug filed at the change quote issue tracker.
 No issue tracker for the addon was found. Email with issue description was sent to kaosmos@nic-nac-project.org.
 
+## Enigmail
+### Description of addon
+It is a addon to encrypt/decrypt emails with Thunderbird
+### Description of incompatibility
+If I recieve an encrypted message, it is neighter decrypted automatically and I have no other possibility to decrypt it, than switching to normal converstaion view.
+### To reproduce
+1) Install Enigmail, onfigure keys of other person
+2) recieve email of this person
+3) nothing happens (instead of enigmail poping up, asking for the key for your pgp-key)
+### Link to bug filed at the addon's issue tracker.
+couldn't find bugzilla-page for this project.... sorry
+
+
 ## New addon template
 ### Description of addon
 ### Description of incompatibility
