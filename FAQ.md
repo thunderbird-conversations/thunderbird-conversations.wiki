@@ -9,6 +9,8 @@ I went great lengths to modify Thunderbird so that it offers better support for 
   * We currently have an issue with empty attachments [issue #375](https://github.com/protz/GMail-Conversation-View/issues/375)
   * If the problem still persists, close Thunderbird, delete the file `global-messages-db.sqlite` in your [Profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird), and restart Thunderbird.
 Any case not covered by the points above should be reported as an issue.
++ **Quick reply**
+The quick reply feature only works for the latest message in the conversation. Also, it doesn't support HTML or adding attachments. This is planned, but it's a big piece of work.
 + **Enigmail, encoding**
   * Sometimes only the encrypted part in an email will be shown. We're investigating that ([issue 360](https://github.com/protz/GMail-Conversation-View/issues/360)).
   * PGP/MIME is barely supported: [issue 172](https://github.com/protz/GMail-Conversation-View/issues/172), [issue 337](https://github.com/protz/GMail-Conversation-View/issues/337) + you need Conversations 2.1 for Enigmail to be initialized properly in the presence of a PGP/MIME email,
@@ -26,7 +28,7 @@ See [[What is threading]] + maybe [bug 646225](https://bugzilla.mozilla.org/show
 + **I have a dark theme, the conversation view is horrible**  
 [issue 189](https://github.com/protz/GMail-Conversation-View/issues/189) has all the details; if you want to help, please do. Otherwise, you can either change to a light-colored theme, or uninstall Conversations.
 + **Recipients all share the same name**  
-Thunderbird Conversations considers that, in a given conversation, all contacts who use the same email address should share the same name. This is also the Gmail behavior. The automated system that's sending threaded emails using the same email address should use a unique hash in the email address to prevent this behavior.
+Thunderbird Conversations considers that, in a given conversation, all contacts who use the same email address should share the same name. This is also the Gmail behavior. The automated system that's sending threaded emails using the same email address should use a unique hash in the email address to prevent this behavior. __Edit__ as of Conversations 2.2, this is only true for contacts that are in one of your address books.
 + **Some messages came back in my inbox / too many messages in my unified inbox / messages I archived are back in the unified inbox**  
 Thunderbird Conversations changes the behavior of the Unified Inbox so that it also displays messages from all of your sent folders. This makes it more consistent with a conversation-oriented Thunderbird. This means if you archived threads, only the messages you received have been archived, and after the customization, those threads (i.e. the messages you sent) are back. The good news is it's easily customizable: right-click on the unified inbox, then Properties > Choose, and uncheck the sent folders.
 + **I don't like the unified inbox / the folder structure is different**  
