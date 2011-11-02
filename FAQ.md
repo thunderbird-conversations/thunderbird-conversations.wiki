@@ -9,7 +9,7 @@ I went great lengths to modify Thunderbird so that it offers better support for 
   * We currently have an issue with empty attachments [issue #375](https://github.com/protz/GMail-Conversation-View/issues/375)
   * If the problem still persists, close Thunderbird, delete the file `global-messages-db.sqlite` in your [Profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird), and restart Thunderbird.
 Any case not covered by the points above should be reported as an issue.
-+ **Quick reply**
++ **Quick reply**  
 The quick reply feature only works for the latest message in the conversation. Also, it doesn't support HTML or adding attachments. This is planned, but it's a big piece of work.
 + **Enigmail, encoding**
   * Sometimes only the encrypted part in an email will be shown. We're investigating that ([issue 360](https://github.com/protz/GMail-Conversation-View/issues/360)).
