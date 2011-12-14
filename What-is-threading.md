@@ -5,7 +5,7 @@ Some references are:
 * [https://wiki.mozilla.org/MailNews:Message_Threading](https://wiki.mozilla.org/MailNews:Message_Threading)
 * [http://www.jwz.org/doc/threading.html](http://www.jwz.org/doc/threading.html)
 
-Some currently open bugs about threading: [https://bugzilla.mozilla.org/show_bug.cgi?id=646225](bug 646225) and [https://bugzilla.mozilla.org/show_bug.cgi?id=663270](bug 663270).
+Some currently open bugs about threading: [bug 646225](https://bugzilla.mozilla.org/show_bug.cgi?id=646225) and [bug 663270](https://bugzilla.mozilla.org/show_bug.cgi?id=663270).
 
 # Email structure
 An email is made of **headers** followed by the **message body**. Headers contain metadata about the message: who sent it, to who, when the message was sent, what the subject is, etc. etc.. The message body is, well, the message body. To see the headers, select a message in your message list, and in the menus, hit View > Message source. You will see the raw contents of the message. Everything before the first blank line is the message source is **headers**. The rest is the message body. We'll mainly talk about headers here.
