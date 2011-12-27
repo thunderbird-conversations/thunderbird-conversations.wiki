@@ -62,4 +62,4 @@ Because users would be even angrier if I tweaked their favourite pref.
 + **Why don't you change the design so that it uses 16px fonts?**  
 Be my guest, I'd be more than happy to have someone refresh the design. I'm no designer, so I can't do it. As I said, the design looks ugly with 16px fonts.
 + **Why doesn't it use fixed-width (monospace) fonts like Thunderbird used to?**
-Disable all body font tweaks. See #528.
+Disable all body font tweaks. See [#528](https://github.com/protz/GMail-Conversation-View/issues/528#issuecomment-3280099).
