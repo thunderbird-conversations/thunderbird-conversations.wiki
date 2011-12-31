@@ -1,27 +1,28 @@
 + **Font inconsistencies / small fonts / font issues**  
 See [[Fonts]]
++ **Emails are not grouped together**
+Make sure you hit (in the menus) `View > Sort By > Threaded` then `View > Threads > Collapse all threads`
++ **Email are grouped together!**
+Make sure you hit (in the menus) `View > Sort By > Unthreaded`
++ **Sometimes (when switching folders) the conversation view is stucked on the previous conversation**
+Conflict with Compact Header. Uninstall the addon.
 + **Your addon is not compatible with Thunderbird [N-1]! How come?**  
 I went great lengths to modify Thunderbird so that it offers better support for my extension. Most of the modifications I did were not enabled in Thunderbird [N-1] because it is the policy not to land new features on a stable branch, so the only Thunderbird versions that have the right features for my extension are Thunderbird [N] and up. You can download a compatible Thunderbird version from <a href="http://www.mozillamessaging.com/en-US/thunderbird/">the official Mozilla Messaging website</a>.
-+ **Attachments are not displayed.**  
-  * UUEncoded attachments are not supported, see [issue #362](https://github.com/protz/GMail-Conversation-View/issues/362)
-  * Detached attachments are not handled, see [issue #134](https://github.com/protz/GMail-Conversation-View/issues/134).
-  * Make sure you're running version 2.0.8 or later. There used to be two attachment-related bugs in the previous versions.
-  * We currently have an issue with empty attachments [issue #375](https://github.com/protz/GMail-Conversation-View/issues/375)
-  * If the problem still persists, close Thunderbird, delete the file `global-messages-db.sqlite` in your [Profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird), and restart Thunderbird.
++ **Attachments are not displayed.**
+  * Close Thunderbird, delete the file `global-messages-db.sqlite` in your [Profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird), and restart Thunderbird.
+  * If the problem still persists, switch to Thunderbird 11, currently (201111231) known as Earlybird, available from the [channels page](http://www.mozilla.org/en-US/thunderbird/channel).
 Any case not covered by the points above should be reported as an issue.
 + **Quick reply**  
 The quick reply feature only works for the latest message in the conversation. Also, it doesn't support HTML or adding attachments. This is planned, but it's a big piece of work.
-+ **Enigmail, encoding**
-  * Sometimes only the encrypted part in an email will be shown. We're investigating that ([issue 360](https://github.com/protz/GMail-Conversation-View/issues/360)).
-  * PGP/MIME is barely supported: [issue 172](https://github.com/protz/GMail-Conversation-View/issues/172), [issue 337](https://github.com/protz/GMail-Conversation-View/issues/337) + you need Conversations 2.1 for Enigmail to be initialized properly in the presence of a PGP/MIME email,
-  * Encoding issues have been fixed in 2.0.7 [issue 256](https://github.com/protz/GMail-Conversation-View/issues/256),
-  * S/MIME is not supported [issue 176](https://github.com/protz/GMail-Conversation-View/issues/176), might be fixed when the core fix for issue #337 lands.
++ **Enigmail, S/MIME**
+  * Only Thunderbird 11 (see above) has good support for Enigmail and S/MIME
+  * For the best Enigmail support, you'll need a recent version of Thunderbird Conversations (grab the latest build on the [dev builds page](http://jonathan.xulforum.org/files/gcv-nightlies/)).
 + **Feature X from Thunderbird doesn't work in Thunderbird Conversations**  
 Usually, if a feature doesn't work, it's just that Thunderbird has no provisions to interact with the Conversation view, which means I have to fix both Thunderbird and Thunderbird Conversations. Frequently mentioned features:
   * autoscroll doesn't work [issue 291](https://github.com/protz/GMail-Conversation-View/issues/291)
   * return receipts are not sent [issue 129](https://github.com/protz/GMail-Conversation-View/issues/129)
   * quoting only selected text doesn't work [issue 174](https://github.com/protz/GMail-Conversation-View/issues/174)
-  * place replies in the folder of the message being replied to doesn't work [issue 301](https://github.com/protz/GMail-Conversation-View/issues/301)
+  * Ctrl-F is not implemented [issue 241](https://github.com/protz/GMail-Conversation-View/issues/241), it would need significant hacking on the gecko side to work properly
   * open message in a new window doesn't work, and I don't plan on implementing it.
 + **Your add-on doesn't thread my messages correctly! / Unrelated messages in the same conversation**  
 See [[What is threading]] + maybe [bug 646225](https://bugzilla.mozilla.org/show_bug.cgi?id=646225).
@@ -31,7 +32,7 @@ See [[What is threading]] + maybe [bug 646225](https://bugzilla.mozilla.org/show
 Thunderbird Conversations considers that, in a given conversation, all contacts who use the same email address should share the same name. This is also the Gmail behavior. The automated system that's sending threaded emails using the same email address should use a unique hash in the email address to prevent this behavior. __Edit__ as of Conversations 2.2, this is only true for contacts that are in one of your address books.
 + **Some messages came back in my inbox / too many messages in my unified inbox / messages I archived are back in the unified inbox**  
 Thunderbird Conversations changes the behavior of the Unified Inbox so that it also displays messages from all of your sent folders. This makes it more consistent with a conversation-oriented Thunderbird. This means if you archived threads, only the messages you received have been archived, and after the customization, those threads (i.e. the messages you sent) are back. The good news is it's easily customizable: right-click on the unified inbox, then Properties > Choose, and uncheck the sent folders.
-+ **I don't like the unified inbox / the folder structure is different**  
++ **I don't like the unified inbox / the folder structure is different / missing folders**  
 In the menus, `View > Folders > All`. This entry also covers symptoms usually described as "do a backup before you try this piece of $*§$%#", or "Really sucks!!!!".
 + **I want the reply to be above/below quoted text**  
 See [the SuMo page on account preferences](https://support.mozillamessaging.com/en-US/kb/reply-above-or-below-quoted-text)
