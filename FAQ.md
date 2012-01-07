@@ -5,7 +5,7 @@ Make sure you hit (in the menus) `View > Sort By > Threaded` then `View > Thread
 + **Email are grouped together!**  
 Make sure you hit (in the menus) `View > Sort By > Unthreaded`
 + **Sometimes (when switching folders) the conversation view is stucked on the previous conversation**  
-Conflict with Compact Header. Uninstall the addon.
+Upgrade Compact Header to v2.0.1
 + **Your addon is not compatible with Thunderbird [N-1]! How come?**  
 I went great lengths to modify Thunderbird so that it offers better support for my extension. Most of the modifications I did were not enabled in Thunderbird [N-1] because it is the policy not to land new features on a stable branch, so the only Thunderbird versions that have the right features for my extension are Thunderbird [N] and up. You can download a compatible Thunderbird version from <a href="http://www.mozillamessaging.com/en-US/thunderbird/">the official Mozilla Messaging website</a>.
 + **Attachments are not displayed.**
