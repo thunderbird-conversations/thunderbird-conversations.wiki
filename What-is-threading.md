@@ -28,6 +28,10 @@ In case two messages in Alice's inbox refer to message id "SomeMsg1", and the me
 ## Why does threading fail? 
 Some badly behaved MUAs will **fail** to set the correct `References:` or `In-Reply-To:` headers. This is bad attitude, because the recipient's MUA will have no information to thread the resulting messages together. If Thunderbird Conversations fails to thread messages together, ask the other participants in the conversation to use a modern MUA!
 
+Another reason why threading fails is that there's an email gateway in-between you and your recipient that rewrites Message-IDs. When the message with ID "AliceMsg1" is re-dispatched (say, by an enterprise mail server), its message-id is changed to "FooBar". When Bob replies, there may be a `In-Reply-To` header, but it refers to "FooBar" instead of "AliceMsg1".
+
+Mailing lists that try to offer different gateways (google groups, email, NNTP) also often exhibit this behavior.
+
 # Hidden threading preferences
 ## Using the subject to figure out threading
 Thunderbird can be configured to use the email's subjects to figure out threading. This is potentially dangerous, because it might thread together messages that aren't related. If person A sends a message with subject `Hello`, and another person sends a message with subject `Re: Hello`, the two will be threaded together always.
