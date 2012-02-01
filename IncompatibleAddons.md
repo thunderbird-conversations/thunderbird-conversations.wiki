@@ -80,6 +80,16 @@ Subject: %%4
 ### Link to bug filed at the change quote issue tracker.
 No issue tracker for the addon was found. Email with issue description was sent to kaosmos@nic-nac-project.org.
 
+## Message Notes Plus
+### Description of addon
+Allows to add notes to messages.
+### Description of incompatibility
+Cannot be used because the Conversations add-on replaces standard Thunderbird's message reader area.
+### To reproduce
+1) Just doesn't work.
+### Link to bug filed at the addon's issue tracker.
+http://mnpforum.alehro00.com/Message-Notes-Plus-for-Thunderbird-1-2-2-9-td4337293.html
+
 ## New addon template
 ### Description of addon
 ### Description of incompatibility
