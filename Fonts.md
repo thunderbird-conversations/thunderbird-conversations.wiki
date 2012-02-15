@@ -63,3 +63,7 @@ Because users would be even angrier if I tweaked their favourite pref.
 Be my guest, I'd be more than happy to have someone refresh the design. I'm no designer, so I can't do it. As I said, the design looks ugly with 16px fonts.
 + **Why doesn't it use fixed-width (monospace) fonts like Thunderbird used to?**
 Disable all body font tweaks. See [#528](https://github.com/protz/GMail-Conversation-View/issues/528#issuecomment-3280099).
+
+## Font in the quick reply
+
+The quick reply feature does not do HTML composition: this means you cannot control the font your message will appear in. HTML is planned, but it's a huge piece of work. Right now, it will send emails as plain text; this means they will display on the other end using whatever font the recipient has chosen. If you find that the font in the quick reply is too small for your taste because you find it hard to read when composing a message, [#553](https://github.com/protz/GMail-Conversation-View/issues/553) has a trick to make it better suit your tastes.
