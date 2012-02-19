@@ -50,6 +50,7 @@ Usually, if a feature doesn't work, it's just that Thunderbird has no provisions
   * return receipts are not sent [issue 129](https://github.com/protz/GMail-Conversation-View/issues/129)
   * quoting only selected text doesn't work [issue 174](https://github.com/protz/GMail-Conversation-View/issues/174)
   * Ctrl-F is not implemented [issue 241](https://github.com/protz/GMail-Conversation-View/issues/241), it would need significant hacking on the gecko side to work properly
+  * back/forward is broken by the addon [issue #393](https://github.com/protz/GMail-Conversation-View/issues/393)
   * open message in a new window doesn't work, and I don't plan on implementing it.
 + **Your add-on doesn't work with newsgroups. Why?**  
 That's [bug 478167](https://bugzilla.mozilla.org/show_bug.cgi?id=478167). Basically, Thunderbird doesn't have a suitable representation of newsgroups messages. So until the bug is fixed, there's really nothing I can do.
