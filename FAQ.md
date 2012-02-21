@@ -19,6 +19,8 @@ The conversation view doesn't have support for reversing the order of the messag
 The quick reply feature only works for the latest message in the conversation. Also, it doesn't support HTML or adding attachments. This is planned, but it's a big piece of work.
 + **I want the reply to be above/below quoted text**  
 See [the SuMo page on account preferences](https://support.mozillamessaging.com/en-US/kb/reply-above-or-below-quoted-text)
++ **How can I disable the quick reply?**  
+See [[Tips-and-tricks:-Disabling-the-"Quick-Reply"-feature]]
 
 ## Interaction with other addons
 + **Sometimes (when switching folders) the conversation view is stuck on the previous conversation**  
@@ -60,3 +62,5 @@ Same answer.
 If you're seeing something that looks like below:  
 ![Thread summary](http://jonathan.xulforum.org/files/tour11.png)  
 Then *this is normal*, this is *standard Thunderbird code*, not my extension. This feature was introduced in Thunderbird 3.x, my extension works on top of it and enhances this thread summary by allowing you to do much more. You might want to hit View > Sort By > Unthreaded to get rid of this.
++ **Customizing the appearance of the Conversation View**  
+It is recommended you use the Stylish addon (see [[Tips-and-tricks:-Disabling-the-"Quick-Reply"-feature]] for an example). Alternatively, if you insist on using the [userChrome.css](http://kb.mozillazine.org/index.php?title=UserChrome.css) file, you need to enclose all your modifications within a `@moz-document` directive. See the [[Sample userChrome.css]] page for an example.
