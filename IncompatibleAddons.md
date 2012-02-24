@@ -65,7 +65,7 @@ CHANGE QUOTE AND REPLY FORMAT (ex changequote): it's an extension that changes t
 Addon works inconsistent using conversation reply/reply all/forward options.
 
 ### To reproduce
-1) Setup change quote add-on to use custom reply header to smth like this:
+1) Setup change quote add-on to use custom reply header to something like this:
 
 	-------- Original Message --------
 	From: %%1
