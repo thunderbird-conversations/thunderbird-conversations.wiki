@@ -5,7 +5,7 @@ Some people who use Rich Text by default for replies may never wish to see the Q
 With Thunderbird Conversations and Stylish installed, you can create the following Stylish script:
 
     .message:last-child .messageFooter 
-      {display: inline !important;}
+      {display: block !important;}
     
     .quickReply 
       {display: none !important;}
