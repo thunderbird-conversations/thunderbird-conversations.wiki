@@ -1,3 +1,5 @@
 In the Preferences (`Tools > Options`, `Edit > Preferences` or `Thunderbird > Preferences`), hit `Advanced > General > Config Editor`. There, set `conversations.logging_enabled` to true. Restart Thunderbird. Copy/paste any relevant errors that appear in `Tools > Error Console`.
 
+If the global search feature is not working (search box in the top right corner of the screen, labeled `Search...`), try deleting the `global-message-db.sqlite` file in your [profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird) and restarting Thunderbird.
+
 Glodebug is an addon that usually provides useful information to me. Download it from [here](http://jonathan.xulforum.org/files/glodebug.xpi). Then, restart Thunderbird, and right-click on the main toolbar. Add the `glodebug` button to it. Select the faulty message, and hit the button. This should open a new tab with all sorts of information about the message.
