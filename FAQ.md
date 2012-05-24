@@ -7,10 +7,15 @@ See [[Fonts]]
 Any case not covered by the points above should be reported as an issue.
 
 Or: create file fixThunderbird.bat, edit it, paste:
+
 echo Close Thunderbird
+
 pause
+
 del C:\Users\USER\AppData\Roaming\Thunderbird\Profiles\PROFILE_FOLDER_NAME\global-messages-db.sqlite
+
 echo You can open Thunderbird back
+
 pause
 
 Notice to change USER to your user name and PROFILE_FOLDER_NAME to the profile name (you find it in the path above).
