@@ -6,27 +6,10 @@ There are currently two painful issues in Thunderbird Conversations, both due to
 ## Message display
 + **Font inconsistencies / small fonts / font issues**  
 See [[Fonts]]
-+ **Attachments are not displayed.**
++ **Attachments are not displayed.**  
   * Close Thunderbird, delete the file `global-messages-db.sqlite` in your [Profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird), and restart Thunderbird.
   * If the problem still persists, switch to Thunderbird 11, currently (201111231) known as Earlybird, available from the [channels page](http://www.mozilla.org/en-US/thunderbird/channel).
 Any case not covered by the points above should be reported as an issue.
-
-Or: create file fixThunderbird.bat, edit it, paste:
-
-echo Close Thunderbird
-
-pause
-
-del C:\Users\USER\AppData\Roaming\Thunderbird\Profiles\PROFILE_FOLDER_NAME\global-messages-db.sqlite
-
-echo You can open Thunderbird back
-
-pause
-
-Notice to change USER to your user name and PROFILE_FOLDER_NAME to the profile name (you find it in the path above).
-
-Run the fixThunderbird.bat and enjoy :)
-
 + **I have a dark theme, the conversation view is horrible**  
 [issue 189](https://github.com/protz/GMail-Conversation-View/issues/189) has all the details; if you want to help, please do. Otherwise, you can either change to a light-colored theme, or uninstall Conversations.
 + **Recipients all share the same name**  
