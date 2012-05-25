@@ -1,7 +1,7 @@
 There are currently two painful issues in Thunderbird Conversations, both due to bugs in Thunderbird.
 
 * When displaying a sent message, it is grouped with another unrelated conversation. See [this thread](https://getsatisfaction.com/mozilla_messaging/topics/new_sent_mail_is_shown_with_an_unrelated_conversation) and [this bug](https://bugzilla.mozilla.org/show_bug.cgi?id=646225)
-* Thunderbird Conversations not working at all. Solution in [this thread](https://getsatisfaction.com/mozilla_messaging/topics/thunderbird_conversations_not_working_correctly_on_osx)
+* Thunderbird Conversations not working at all. Solution in [this thread](https://getsatisfaction.com/mozilla_messaging/topics/thunderbird_conversations_not_working_correctly_on_osx), tracked in [this bug](https://bugzilla.mozilla.org/show_bug.cgi?id=754780).
 
 ## Message display
 + **Font inconsistencies / small fonts / font issues**  
