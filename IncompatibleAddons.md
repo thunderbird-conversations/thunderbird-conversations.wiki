@@ -91,17 +91,6 @@ Cannot be used because the Conversations add-on replaces standard Thunderbird's 
 ### Link to bug filed at the addon's issue tracker.
 http://mnpforum.alehro00.com/Message-Notes-Plus-for-Thunderbird-1-2-2-9-td4337293.html
 ***
-## Enigmail
-### Allows the use of gpg mail actions (encryption, decryption, signing) for email messages
-### No longer able to decrypt mail when Thunderbird Conversations is enabled
-### To reproduce
-1) Install enigmail, and successfully decrypt messages   
-2) Install Thunderbird conversations, no longer is mail decrypted or prompted to decrypt
-3) Switch to classic view and you will again be able to decrypt a message but not other messages in the conversation until you open them each in classic view
-3)
-### Link to bug filed at the addon's issue tracker.
-
-***
 ## New addon template
 ### Description of addon
 ### Description of incompatibility
