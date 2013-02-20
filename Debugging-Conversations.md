@@ -1,4 +1,4 @@
-In the Preferences (`Tools > Options`, `Edit > Preferences` or `Thunderbird > Preferences`), hit `Advanced > General > Config Editor`. There, set `conversations.logging_enabled` to true. Restart Thunderbird. Copy/paste any relevant errors that appear in `Tools > Error Console`.
+In the addon's preferences, enable debugging, then restart Thunderbird. Afterwards, please launch Thunderbird from a terminal and report any failures that appear there ([this page](http://kb.mozillazine.org/Command_line_arguments_%28Thunderbird%29) has information as to how to launch Thunderbird, possibly with the `-console` option on Windows).
 
 If the global search feature is not working (search box in the top right corner of the screen, labeled `Search...`), try deleting the `global-message-db.sqlite` file in your [profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird) and restarting Thunderbird.
 
