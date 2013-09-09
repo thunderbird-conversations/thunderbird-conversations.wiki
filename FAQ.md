@@ -20,7 +20,7 @@ If [bug 80713](https://bugzilla.mozilla.org/show_bug.cgi?id=80713) was fixed, th
 The conversation view doesn't have support for reversing the order of the messages. There used to be such a feature, but it added a tremendous amount of complexity in the code, so the big 2011 summer rewrite removed the feature.
 
 ## Quick reply
-+ **Quick reply**  
++ **Quick reply (HTML)**  
 The quick reply feature only works for the latest message in the conversation. Also, it doesn't support HTML or adding attachments. This is planned, but it's a big piece of work.
 + **I want the reply to be above/below quoted text**  
 See [the SuMo page on account preferences](https://support.mozillamessaging.com/en-US/kb/reply-above-or-below-quoted-text)
