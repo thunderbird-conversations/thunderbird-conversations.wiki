@@ -90,7 +90,28 @@ Cannot be used because the Conversations add-on replaces standard Thunderbird's 
 1) Just doesn't work.
 ### Link to bug filed at the addon's issue tracker.
 http://mnpforum.alehro00.com/Message-Notes-Plus-for-Thunderbird-1-2-2-9-td4337293.html
+
 ***
+## Todoist
+### Description of addon
+Official Thunderbird add-on that integrates Todoist.com with your email.
+### Description of incompatibility
+With Conversations enabled, the "Add Email as Task" functionality doesn't work, and clicking existing email tasks does not open the email for reference
+### To reproduce
+First issue:  
+1) Identify email you want to convert to a task  
+2) Click the "Add Task" button (+) in the Todoist menubar  
+3) Click "Add Email as Task"  
+4) Observe lack of new task creation  
+
+Second issue:  
+1) Within Todoist side-panel, identify a previously-added email task and click it  
+2) Observe that nothing happens - email is not opened for reference  
+### Link to bug filed at the addon's issue tracker.
+https://todoist.com/Support/showQuestion/3168/
+
+***
+
 ## New addon template
 ### Description of addon
 ### Description of incompatibility
