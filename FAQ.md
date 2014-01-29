@@ -49,6 +49,8 @@ Thunderbird Conversations changes the behavior of the Unified Inbox so that it a
 In the menus, `View > Folders > All`. This entry also covers symptoms usually described as "do a backup before you try this piece of $*§$%#", or "Really sucks!!!!".
 
 ## Misc
++ **Untranslated folder names**  
+This is [issue #622](https://github.com/protz/GMail-Conversation-View/issues/622). I have no idea what causes this, and this only happens when using the distribution builds on Linux that use separate language packs. I suspect the issue is related to the language packs and the addon being both restartless, but I have been unable to debug it further. Any help is welcome.
 + **Your addon is not compatible with Thunderbird [N-1]! How come?**  
 I went great lengths to modify Thunderbird so that it offers better support for my extension. Most of the modifications I did were not enabled in Thunderbird [N-1] because it is the policy not to land new features on a stable branch, so the only Thunderbird versions that have the right features for my extension are Thunderbird [N] and up. You can download a compatible Thunderbird version from <a href="http://www.mozillamessaging.com/en-US/thunderbird/">the official Mozilla Messaging website</a>.
 + **Feature X from Thunderbird doesn't work in Thunderbird Conversations**  
