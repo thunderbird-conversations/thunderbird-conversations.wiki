@@ -39,8 +39,8 @@ As conversations is replacing the message reader, extensions that interact with 
 ## Message list (thread pane)
 + **Unified Folder message list is empty**
 First of all make sure properties are set correctly. Right-click on unified folder and click 'Properties'. You should check these two:
-* click 'Choose' and make sure appropariate inboxes are checked.
-* Make sure criteria for search in saved folder set either to 'Match all messages' or you have proper criteria set.
+  * click 'Choose' and make sure appropariate inboxes are checked.
+  * Make sure criteria for search in saved folder set either to 'Match all messages' or you have proper criteria set.
 + **Your add-on doesn't thread my messages correctly! / Unrelated messages in the same conversation**  
 See [[What is threading]] + maybe [bug 646225](https://bugzilla.mozilla.org/show_bug.cgi?id=646225).
 + **Emails are not grouped together**  
