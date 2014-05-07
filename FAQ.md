@@ -37,9 +37,9 @@ Upgrade Compact Header to v2.0.1
 As conversations is replacing the message reader, extensions that interact with the message reader won't work with Conversations. The good news is, I've taken this case into account and other addons can write "plugins" to interact with conversations if it's installed. <a href="http://blog.xulforum.org/index.php?post/2010/11/27/Thunderbird-Conversations-plugins">I blogged about it</a>. Please send an email to your favorite addon author, and point them to this blog post. Some cool addon authors have written plugins for Conversations: Lightning and Enigmail are compatible with Conversations!
 
 ## Message list (thread pane)
-+ **Unified Folder message list is empty**
-First of all make sure properties are set correctly. Right-click on unified folder and click 'Properties'. You should check these two:
-  * click 'Choose' and make sure appropariate inboxes are checked.
++ **Unified Folder message list is empty**  
+First of all make sure folder properties are set correctly. Right-click on unified folder and select 'Properties'. You should check these two:
+  * click 'Choose' and make sure appropriate inboxes are checked.
   * Make sure criteria for search in saved folder set either to 'Match all messages' or you have proper criteria set.
 + **Your add-on doesn't thread my messages correctly! / Unrelated messages in the same conversation**  
 See [[What is threading]] + maybe [bug 646225](https://bugzilla.mozilla.org/show_bug.cgi?id=646225).
