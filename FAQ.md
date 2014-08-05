@@ -3,13 +3,16 @@ There are currently two painful issues in Thunderbird Conversations, both due to
 * When displaying a sent message, it is grouped with another unrelated conversation. See [this thread](https://getsatisfaction.com/mozilla_messaging/topics/new_sent_mail_is_shown_with_an_unrelated_conversation) and [this bug](https://bugzilla.mozilla.org/show_bug.cgi?id=646225)
 * Thunderbird Conversations not working at all. Solution in [this thread](https://getsatisfaction.com/mozilla_messaging/topics/thunderbird_conversations_not_working_correctly_on_osx), tracked in [this bug](https://bugzilla.mozilla.org/show_bug.cgi?id=754780).
 
+## Compatibility
++ The **stable version** of Conversations on `addons.mozilla.org` is compatible with the **stable version** of Thunderbird.
++ The **dev version** of Conversations at [http://jonathan.xulforum.org/files/gcv-nightlies/](http://jonathan.xulforum.org/files/gcv-nightlies/) is compatible with the **nightly version** (a.k.a. "Daily") of Thunderbird.
++ There is no version of Conversations guaranteed to work the "beta" and "earlybird" channels of Thunderbird. I can't afford to maintain more than two branches in case that there should be breaking changes in Thunderbird.
+
 ## Message display
 + **Font inconsistencies / small fonts / font issues**  
 See [[Fonts]]
 + **Attachments are not displayed.**  
   * Close Thunderbird, delete the file `global-messages-db.sqlite` in your [Profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird), and restart Thunderbird.
-  * If the problem still persists, switch to Thunderbird 11, currently (201111231) known as Earlybird, available from the [channels page](http://www.mozilla.org/en-US/thunderbird/channel).
-Any case not covered by the points above should be reported as an issue.
 + **I have a dark theme, the conversation view is horrible**  
 [issue 189](https://github.com/protz/GMail-Conversation-View/issues/189) has all the details; if you want to help, please do. Otherwise, you can either change to a light-colored theme, or uninstall Conversations.
 + **Recipients all share the same name**  
@@ -21,7 +24,7 @@ The conversation view doesn't have support for reversing the order of the messag
 
 ## Quick reply
 + **Quick reply (HTML)**  
-The quick reply feature only works for the latest message in the conversation. Also, it doesn't support HTML or adding attachments. This is planned, but it's a big piece of work.
+The quick reply feature only works for the latest message in the conversation.
 + **I want the reply to be above/below quoted text**  
 See [the SuMo page on account preferences](https://support.mozillamessaging.com/en-US/kb/reply-above-or-below-quoted-text)
 + **How can I disable the quick reply?**  
@@ -32,7 +35,6 @@ See [[Tips-and-tricks:-Disabling-the-"Quick-Reply"-feature]]
 Upgrade Compact Header to v2.0.1
 + **Enigmail, S/MIME**
   * Only Thunderbird 11 (see above) has good support for Enigmail and S/MIME
-  * For the best Enigmail support, you'll need a recent version of Thunderbird Conversations (grab the latest build on the [dev builds page](http://jonathan.xulforum.org/files/gcv-nightlies/)).
 + **Extension XXX does not work with Thunderbird Conversations.**  
 As conversations is replacing the message reader, extensions that interact with the message reader won't work with Conversations. The good news is, I've taken this case into account and other addons can write "plugins" to interact with conversations if it's installed. <a href="http://blog.xulforum.org/index.php?post/2010/11/27/Thunderbird-Conversations-plugins">I blogged about it</a>. Please send an email to your favorite addon author, and point them to this blog post. Some cool addon authors have written plugins for Conversations: Lightning and Enigmail are compatible with Conversations!
 
