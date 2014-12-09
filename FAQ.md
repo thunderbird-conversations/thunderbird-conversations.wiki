@@ -51,7 +51,7 @@ Make sure you hit (in the menus) `View > Sort By > Unthreaded`
 + **Some messages came back in my inbox / too many messages in my unified inbox / messages I archived are back in the unified inbox**  
 Thunderbird Conversations changes the behavior of the Unified Inbox so that it also displays messages from all of your sent folders. This makes it more consistent with a conversation-oriented Thunderbird. This means if you archived threads, only the messages you received have been archived, and after the customization, those threads (i.e. the messages you sent) are back. The good news is it's easily customizable: right-click on the unified inbox, then Properties > Choose, and uncheck the sent folders.
 + **I don't like the unified inbox / the folder structure is different / missing folders**  
-In the menus, `View > Folders > All`. This entry also covers symptoms usually described as "do a backup before you try this piece of $*§$%#", or "Really sucks!!!!".
+In the menu bar (not available via menu button), `View > Folders > All`. This entry also covers symptoms usually described as "do a backup before you try this piece of $*§$%#", or "Really sucks!!!!".
 
 ## Misc
 + **Untranslated folder names**  
