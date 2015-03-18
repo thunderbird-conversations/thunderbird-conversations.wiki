@@ -11,7 +11,8 @@ There are currently one main painful issue in Thunderbird Conversations.
 + **Font inconsistencies / small fonts / font issues**  
 See [[Fonts]]
 + **Attachments are not displayed.**  
-  * Close Thunderbird, delete the file `global-messages-db.sqlite` in your [Profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird), and restart Thunderbird.
+Close Thunderbird, delete the file `global-messages-db.sqlite` in your [Profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird), and restart Thunderbird.
+It can take some minutes for the global search to do the indexing. If the indexing is done, the attachments get displayed.
 + **I have a dark theme, the conversation view is horrible**  
 [issue 189](https://github.com/protz/GMail-Conversation-View/issues/189) has all the details; if you want to help, please do. Otherwise, you can either change to a light-colored theme, or uninstall Conversations.
 + **Recipients all share the same name**  
