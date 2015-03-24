@@ -13,8 +13,6 @@ See [[Fonts]]
 + **Attachments are not displayed.**  
 Close Thunderbird, delete the file `global-messages-db.sqlite` in your [Profile folder](http://kb.mozillazine.org/Profile_folder_-_Thunderbird), and restart Thunderbird.
 It can take some minutes for the global search to do the indexing. If the indexing is done, the attachments get displayed. If you still can't get to the attachments use the classic view. There is still an open issue: https://github.com/protz/GMail-Conversation-View/issues/841
-+ **I have a dark theme, the conversation view is horrible**  
-[issue 189](https://github.com/protz/GMail-Conversation-View/issues/189) has all the details; if you want to help, please do. Otherwise, you can either change to a light-colored theme, or uninstall Conversations.
 + **Recipients all share the same name**  
 Thunderbird Conversations considers that, in a given conversation, all contacts who use the same email address should share the same name. This is also the Gmail behavior. The automated system that's sending threaded emails using the same email address should use a unique hash in the email address to prevent this behavior. __Edit__ as of Conversations 2.2, this is only true for contacts that are in one of your address books.
 + **There is some delay when unfolding a message / the message takes forever to display / the message seems to resize very fast when I first open it.**  
@@ -57,8 +55,6 @@ Thunderbird Conversations changes the behavior of the Unified Inbox so that it a
 In the menu bar (not available via menu button), `View > Folders > All`. This entry also covers symptoms usually described as "do a backup before you try this piece of $*§$%#", or "Really sucks!!!!".
 
 ## Misc
-+ **Untranslated folder names**  
-This is [issue #622](https://github.com/protz/GMail-Conversation-View/issues/622). I have no idea what causes this, and this only happens when using the distribution builds on Linux that use separate language packs. I suspect the issue is related to the language packs and the addon being both restartless, but I have been unable to debug it further. Any help is welcome.
 + **Your addon is not compatible with Thunderbird [N-1]! How come?**  
 I went great lengths to modify Thunderbird so that it offers better support for my extension. Most of the modifications I did were not enabled in Thunderbird [N-1] because it is the policy not to land new features on a stable branch, so the only Thunderbird versions that have the right features for my extension are Thunderbird [N] and up. You can download a compatible Thunderbird version from <a href="http://www.mozillamessaging.com/en-US/thunderbird/">the official Mozilla Messaging website</a>.
 + **Feature X from Thunderbird doesn't work in Thunderbird Conversations**  
