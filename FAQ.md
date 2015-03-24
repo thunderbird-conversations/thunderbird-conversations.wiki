@@ -29,6 +29,8 @@ The quick reply feature only works for the latest message in the conversation.
 See [the SuMo page on account preferences](https://support.mozillamessaging.com/en-US/kb/reply-above-or-below-quoted-text)
 + **How can I disable the quick reply?**  
 See [[Tips-and-tricks:-Disabling-the-"Quick-Reply"-feature]]
++ **Autocompletion doesn't work as expected** 
+Autocompletion pokes into the Gloda autocompleter, rather than the legacy Address Book autocompletion engine. The legacy autocompletion is notoriously difficult to work with, and there are no plans to use it in the next future.
 
 ## Interaction with other addons
 + **Sometimes (when switching folders) the conversation view is stuck on the previous conversation**  
