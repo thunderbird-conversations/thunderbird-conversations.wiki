@@ -1,5 +1,6 @@
-There are currently one main painful issue in Thunderbird Conversations.
+There are currently two painful issues in Thunderbird Conversations.
 
+* After upgrading to Thunderbird 38, your addon is not automatically updated -- you're left with Conversations 2.8.1 which does *not* work with Thunderbird 38. Please hit Tools > Add-ons, make sure Conversations is up to date, and restart Thunderbird for good measure.
 * When displaying a sent message, it is grouped with another unrelated conversation. This is [an underlying issue in Thunderbird](https://bugzilla.mozilla.org/show_bug.cgi?id=646225)
 
 ## Compatibility
