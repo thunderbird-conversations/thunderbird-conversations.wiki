@@ -54,9 +54,6 @@ font-size: 14px !important;
 /*changes border around  the message and eliminates the shadow*/
 
 .message
-
-
-.message
 {
 border: 1px solid #BAD0EF !important;
 -moz-box-shadow: none !important;
