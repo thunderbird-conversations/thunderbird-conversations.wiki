@@ -7,8 +7,6 @@ Originally this guide used Stylish but that extension is no longer recommended. 
 Create a file within your Thunderbird profile folder e.g. `$HOME/.thunderbird/<profile>/chrome/userChrome.css` containing the following:
 
 ```
-@namespace url(http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul);
-
 .message:last-child .messageFooter
   { display: block !important; }
 
