@@ -5,7 +5,7 @@ Thunderbird Conversations is a Thunderbird extension which, as the name implies,
 - a quick reply feature, with autocomplete, that allows you to reply to a thread in a snap,
 - and a few other bonus features.
 
-<b>Are you a user?</b> You might want to check the [[FAQ]] before reporting an issue. <b>Would you like to share some feedback?</b> Head over to GetSatisfaction: <b><a href="http://getsatisfaction.com/mozilla_messaging/topics/new?topic[style]=question&from=company&product=Thunderbird&tag=conversations">Ask a question</a> | <a href="http://getsatisfaction.com/mozilla_messaging/tags/conversations">Others' questions</a></b>!
+<b>Are you a user?</b> You might want to check the [[FAQ]] before reporting an issue.
 
 <b>Documentation</b> is available in the <a href="http://en.flossmanuals.net/thunderbird/thunderbird-conversations/">Thunderbird FLOSS manual</a>. There is a <a href="http://fr.flossmanuals.net/thunderbird/conversations/">French version available</a>.
 
