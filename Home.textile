@@ -7,7 +7,7 @@ Thunderbird Conversations is a Thunderbird extension which, as the name implies,
 
 <b>Are you a user?</b> You might want to check the [[FAQ]] before reporting an issue.
 
-<b>Documentation</b> is available in the <a href="http://en.flossmanuals.net/thunderbird/thunderbird-conversations/">Thunderbird FLOSS manual</a>. There is a <a href="http://fr.flossmanuals.net/thunderbird/conversations/">French version available</a>.
+<b>Documentation</b> is available in the <a href="http://write.flossmanuals.net/thunderbird/thunderbird-conversations/">Thunderbird FLOSS manual</a>. There is a <a href="http://fr.flossmanuals.net/thunderbird/conversations/">French version available</a>.
 
 <b>Are you having troubles integrating Thunderbird Conversations with another extension?</b> There's a Wiki page for <a href="https://github.com/protz/GMail-Conversation-View/wiki/IncompatibleAddons">Incompatible Addons</a>. Please add your own experiences, it is a wiki!
 
