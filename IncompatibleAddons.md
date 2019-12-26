@@ -3,24 +3,6 @@
 This page should document problems arising with the usage of Thunderbird Conversations and other Addons
 
 ***
-## Virtual Identity
-### Description of Virtual Identity
-Virtual Identity allows users to use a catchall email address at his own domain, and assign a custom email address to each contact. Among the extension's features is that when replying to a message the From field of the reply will be set to the value of the To field of the original message.
-
-### Description of incompatibility
-Thunderbird Conversations does not support the use of Virtual Identity for replies, in either the quickreply interface or when opening the reply in a Compose window. In both cases, the To address of the original message is put in a CC field of the reply. Please integrate support for Virtual Identity in Conversation View.
-
-### To reproduce
-1) Install both Virtual Identity and Thunderbird Conversations.  
-2) Receive and email addressed to an address for which you do not have an Identity configured.  
-3) Click Reply
-
-It can be seen that the original To address is now in the CC field, and the To field is set to a configured identity.
-
-### Link to Virtual Identity bug
-https://www.absorb.it/virtual-id/ticket/333
-
-***
 ## Quicktext
 ### Description of Quicktext
 The extension Quicktext has a feature that lets users enter "canned responses" on a keyboard shortcut. 
