@@ -1,11 +1,11 @@
 # Summary on Thunderbird Conversations & fonts
 
-This page details the situation with Thunderbird Conversations and how it interacts with the Thunderbird fonts. There is no one-size-fits-all solution, so because of angry users^W^W^W^W due to popular demand, I created two different preferences to accommodate all situations. These prefs are hidden on the 2.0.x series because I don't want to bother the translators. There will be UI for these prefs in Conversations 2.1.
+This page details the situation with Thunderbird Conversations and how it interacts with the Thunderbird fonts. There is no one-size-fits-all solution, so because of angry users due to popular demand, I created two different preferences to accommodate all situations:
 
-1. `conversations.tweak_bodies` disables all font customizations on message bodies when set to `false`.
-2. `conversations.tweak_chrome` disables the scaling down of the conversation chrome.
+1. `Tweak body fonts` disables all font customizations on message bodies when set to `false`.
+2. `Tweak chrome fonts` disables the scaling down of the conversation chrome.
 
-**These prefs require a restart of Thunderbird, and Conversations 2.0.4.**
+**These prefs require a restart of Thunderbird, and Conversations **
 
 Read on for the full explanation.
 
@@ -48,10 +48,10 @@ I call that pretty ugly.
 
 ## I like changing my fonts, and I also want Conversations to work
 
-Users who tweak their fonts will have trouble enjoying the conversation view. If you're running Conversations 2.0.x, open Preferences > Advanced > General > Config Editor (see [MozillaZine KB](http://kb.mozillazine.org/Menu_differences_in_Windows,_Linux,_and_Mac) if you don't know how to access your preferences). If you're running Conversations 2.1.x, open the addon's preferences. Here's what you can do:
+Users who tweak their fonts will have trouble enjoying the conversation view. Open the addon's preferences. Here's what you can do:
 
-+ disable scaling down of message bodies (pref name: `conversations.tweak_bodies`)
-+ disable scaling down of conversation chrome (pref name: `conversations.tweak_chrome`).
++ disable scaling down of message bodies (`Tweak body fonts`)
++ disable scaling down of conversation chrome (pref name: `Tweak chrome fonts`).
 
 With these two options most users should be happy. Unhappy users are encouraged to submit a patch and offer constructive solutions.
 
