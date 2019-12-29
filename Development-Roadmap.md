@@ -32,13 +32,16 @@ Here is more of a breakdown of what we need to do. The order is by priority, but
         * Find ways of loading locales into the UI
         * Find ways of loading the UI and css files into the UI.
     * This may be possible by moving to WebExtension pages, but we'll need to do some analysis to see if we can get Thunderbird to load them.
-2. Stop saving preferences directly in Thunderbird, move preference handling entirely to local storage.
+2. Simplify the "signal" handling in the backend.
+    * Essentially these are handling asynchronous routines in the backend.
+    * With the move to React, and the rendering at the front-end, do we still need all of these, can we move to async functions and promise handling?
+3. Stop saving preferences directly in Thunderbird, move preference handling entirely to local storage.
     * We are already migrating preferences to local storage, and saving them there, so we should take the next step.
-3. Fix quick reply
+4. Fix quick reply
     * This was dropped in Thunderbird 68 due to having issues and being too complex to initially include in the rewrite. We should try and re-implement this in the new React UI.
-4. Improve the React code
+5. Improve the React code
     * Some of the action handling is botched, especially handling async messages (see various `Services.tm.dispatchToMainThread` in the module code and other places).
     * Add tests, make the UI easier to develop.
-5. Rewrite back-end code into WebExtension APIs
+6. Rewrite back-end code into WebExtension APIs
     * We need to see if we can simplify the back-end code.
     * We need to analyse what's missing from the WebExtension APIs, what we need to replace the code in the backend.
