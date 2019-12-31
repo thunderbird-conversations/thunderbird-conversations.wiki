@@ -8,7 +8,7 @@ With all of this change, Thunderbird Conversations must be rewritten and updated
 
 # The story so far...
 
-Conversations has had a two changes done to it, to help support the 68 series and prepare for future work.
+Conversations has had a two changes done to it recently, to help support the 68 series and prepare for future work.
 
 The first change was for it to be handled as "legacy" add-on within Thunderbird - a hybrid extension that is driven by WebExtension parts but also retained most of the code base in the style of the legacy add-on. The options UI was also rewritten with WebExtension APIs.
 
@@ -18,13 +18,21 @@ One of the intentional side effects of the rewrite was to start to provide a bou
 
 # The future
 
-To prepare for the next major version of Thunderbird, we need to complete switching to a WebExtension. The first version will likely be using a normal WebExtension to drive Conversations, with custom WebExtension API experiments to provide hybrid APIs to allow us to add the full functionality that Conversations need. We will then need to start to examine the Thunderbird WebExtension APIs, proposing new ones and switching where necessary.
+Going forward we need to make it easier for Conversations to work with Thunderbird and to reduce the maintenance burden on Conversations itself. In the past, Conversations has had quite a few breakages as a result of changes in Thunderbird, and reducing the maintenance effort required would allow more time to develop and improve other aspects of Conversations.
 
-Due to the nature of the add-on, to make sure it is fully supported with Thunderbird's long-term future, it may be necessary to make large changes to Thunderbird as well. These will hopefully become clearer as we start to move to be driven by a full WebExtension, and we can discuss with Thunderbird developers as appropriate.
+As part of switching to be a complete WebExtension, we need to work out what APIs and facilities we need Thunderbird to supply, and what our WebExtension looks like as a result. Ideally, we need to move as much of the back-end into Thunderbird as we can, or at least change Thunderbird's architecture to better support our back-end.
 
-Alongside this, we should try and improve the add-on structure by removing unnecessary code, functionality, simplifying the function calls, and improving the react code after the rewrite. Starting to add tests would also be good and useful.
+For example, could the Thunderbird message display be simplified, and re-ordered similarly to Conversations? We could rearrange it so that there's a defined message passing system to a page that displays the messages, but the page could be replaced by a WebExtension, or have WebExtension hooks. This would likely eliminate a lot of the back-end needed for Conversations and just have a message display system.
 
-Here is more of a breakdown of what we need to do. The order is by priority, but multiple stages could be implemented at the same time, if capacity allows.
+# The short term
+
+In the shorter term, to prepare for the next major version of Thunderbird, we need to complete switching to a WebExtension. The first version will likely be using a normal WebExtension to drive Conversations, with custom WebExtension API experiments to provide hybrid APIs to allow us to add the full functionality that Conversations need. We will then need to start to examine the Thunderbird WebExtension APIs, proposing new ones and switching where necessary.
+
+Alongside this, we should try and improve the add-on structure by removing unnecessary code, functionality, simplifying the function calls, and improving the react code after the rewrite. This will help towards clarifying what architecture changes and API additions that need to happen in Thunderbird.
+
+Starting to add tests would also be good and useful.
+
+Here is more of a breakdown of what we need to in the shorter term. The order is by priority, but multiple stages could be implemented at the same time, if capacity allows.
 
 1. Remove the legacy part of the WebExtension, to support the next version:
     * The code in `bootstrap.js` needs moving to behind WebExtension experiment APIs. It is likely that we will drive the new code from `background.js` and we can use some existing WebExtension API (e.g. for obtaining windows) combined with experiment APIs.
@@ -39,6 +47,7 @@ Here is more of a breakdown of what we need to do. The order is by priority, but
     * We are already migrating preferences to local storage, and saving them there, so we should take the next step.
 4. Fix quick reply
     * This was dropped in Thunderbird 68 due to having issues and being too complex to initially include in the rewrite. We should try and re-implement this in the new React UI.
+    * This could be complex, and we should also try to work with the newer extension APIs from the beginning.
 5. Improve the React code
     * Some of the action handling is botched, especially handling async messages (see various `Services.tm.dispatchToMainThread` in the module code and other places).
     * Add tests, make the UI easier to develop.
