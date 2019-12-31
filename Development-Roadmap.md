@@ -24,7 +24,7 @@ As part of switching to be a complete WebExtension, we need to work out what API
 
 For example, could the Thunderbird message display be simplified, and re-ordered similarly to Conversations? We could rearrange it so that there's a defined message passing system to a page that displays the messages, but the page could be replaced by a WebExtension, or have WebExtension hooks. This would likely eliminate a lot of the back-end needed for Conversations and just have a message display system.
 
-# The short term
+# The short term
 
 In the shorter term, to prepare for the next major version of Thunderbird, we need to complete switching to a WebExtension. The first version will likely be using a normal WebExtension to drive Conversations, with custom WebExtension API experiments to provide hybrid APIs to allow us to add the full functionality that Conversations need. We will then need to start to examine the Thunderbird WebExtension APIs, proposing new ones and switching where necessary.
 
