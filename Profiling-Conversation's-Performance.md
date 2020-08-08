@@ -2,7 +2,7 @@ Creating a performance profile can be useful to determine causes of high CPU or 
 
 To do this:
 
-* Go to the Three-bar Menu, select `Tools`, `Developer Tools`, then `Browser Toolbox`.
+* Go to the Three-bar Menu, select `Tools`, `Developer Tools`, then `Developer Toolbox`.
 * As it opens, a prompt will be displayed warning about an incoming connection - accept the prompt.
 * In the new `Developer Tools` window, select the three-dots at the top-right, followed by `Settings`.
 * Under `Default Developer Tools`, ensure `Performance` is checked.
