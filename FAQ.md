@@ -1,6 +1,6 @@
 ## Known Issues
 
-* For the most up-to-date known issues, please see the [homepage of the addon](https://addons.thunderbird.net/en-US/thunderbird/addon/gmail-conversation-view/#addon-description).
+* For the most up-to-date known issues, please see the [issue list](https://github.com/thunderbird-conversations/thunderbird-conversations/issues). Big issues may also be sometimes listed on the [homepage of the addon](https://addons.thunderbird.net/en-US/thunderbird/addon/gmail-conversation-view/#addon-description).
 * When displaying a sent message, it is grouped with another unrelated conversation. This is [an underlying issue in Thunderbird](https://bugzilla.mozilla.org/show_bug.cgi?id=646225)
 
 ## Compatibility
