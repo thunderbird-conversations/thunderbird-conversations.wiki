@@ -13,7 +13,7 @@ See [[Fonts]]
 + **There is some delay when unfolding a message / the message takes forever to display / the message seems to resize very fast when I first open it.**  
 If [bug 80713](https://bugzilla.mozilla.org/show_bug.cgi?id=80713) was fixed, this would probably be handled much better, but as for now, we have to resort to ugly workarounds. Not much we can do here either.
 + **I want the most recent message on top**  
-The conversation view doesn't have support for reversing the order of the messages. There used to be such a feature, but it added a tremendous amount of complexity in the code.
+The conversation view doesn't have support for reversing the order of the messages. There used to be such a feature, but it added a tremendous amount of complexity in the code. It is probably more viable with recent rewrites, but until we have sorted out all the [proper](https://github.com/thunderbird-conversations/thunderbird-conversations/issues/1348) [support](https://github.com/thunderbird-conversations/thunderbird-conversations/issues/1361) for new versions of Thunderbird, that's not something we want to investigate implementing.
 
 ## Quick reply
 + **Quick reply (HTML)**  
