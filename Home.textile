@@ -15,4 +15,4 @@ Thunderbird Conversations is a Thunderbird extension which, as the name implies,
 
 Looking for Bugzilla + Conversations instructions? Read [[BzConversations]].
 
-This is the developer portal. The stable version of this addon is available <a href="https://addons.mozilla.org/en-US/thunderbird/addon/54035">on addons.mozilla.org</a>. I regularly upload development builds on <a href="http://jonathan.xulforum.org/files/gcv-nightlies/">my personal website</a>. Hit the "Issues" link above if you want to report a bug.
+This is the developer portal. The stable version of this addon is available <a href="https://addons.mozilla.org/en-US/thunderbird/addon/54035">on addons.mozilla.org</a>. Hit the "Issues" link above if you want to report a bug.
