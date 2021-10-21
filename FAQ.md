@@ -21,7 +21,7 @@ The quick reply feature only works for the latest message in the conversation.
 + **I want the reply to be above/below quoted text**  
 See [the SuMo page on account preferences](https://support.mozilla.org/kb/reply-above-or-below-quoted-text)
 + **How can I disable the quick reply?**  
-See [[Tips-and-tricks:-Disabling-the-"Quick-Reply"-feature]]
+You can disable quick reply by going into the add-on preferences and checking "Hide Quick Reply".
 + **Autocompletion doesn't work as expected**  
 Autocompletion pokes into the Gloda autocompleter, rather than the legacy Address Book autocompletion engine. This means that it indexes all people found in the to/cc fields of your emails, and suggests the most frequently contacted people. The legacy autocompletion is notoriously difficult to work with, and there are no plans to use it in the next future.
 
