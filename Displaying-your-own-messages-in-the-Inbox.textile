@@ -1,7 +1,7 @@
 This an often requested feature, but actually Thunderbird has enough to enable it without using my extension. Here are the instructions:
 
 <ul>
-<li>Select from "View" menu Folders &gt; Unified to switch to "Unified folders" mode. This will show you virtual composite folders in the folder pane (left part of the screen).</li>
+<li>From View menu, select Folders &gt; Unified to switch to "Unified folders" mode. This will show you virtual composite folders in the folder pane (left part of the screen).</li>
 <li>Right-click Inbox, then select Properties.</li>
 <li>Click the "Choose..." button.</li>
 <li>Select all of your "Sent" folders.</li>
