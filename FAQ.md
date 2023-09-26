@@ -48,10 +48,8 @@ In the menu bar (not available via menu button), `View > Folders > All`. This en
 ## Misc
 + **Feature X from Thunderbird doesn't work in Thunderbird Conversations**  
 Usually, if a feature doesn't work, it's just that Thunderbird has no provisions to interact with the Conversation view, which means I have to fix both Thunderbird and Thunderbird Conversations. Frequently mentioned features:
-  * autoscroll doesn't work [issue 291](https://github.com/protz/GMail-Conversation-View/issues/291)
   * return receipts are not sent [issue 129](https://github.com/protz/GMail-Conversation-View/issues/129)
   * quoting only selected text doesn't work [issue 174](https://github.com/protz/GMail-Conversation-View/issues/174)
-  * Ctrl-F is not implemented [issue 241](https://github.com/protz/GMail-Conversation-View/issues/241), it would need significant hacking on the gecko side to work properly
   * back/forward is broken by the addon [issue #393](https://github.com/protz/GMail-Conversation-View/issues/393)
   * open message in a new window doesn't work, and we don't plan on implementing it.
 + **Your add-on doesn't work with newsgroups. Why?**  
