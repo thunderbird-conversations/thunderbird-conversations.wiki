@@ -8,6 +8,10 @@
 + There is no version of Conversations guaranteed to work the "beta" channels of Thunderbird. We can't afford to maintain more than two branches in case that there should be breaking changes in Thunderbird.
 
 ## Message display
++ **Unrelated messages are displayed in the conversation.**
+The Conversations add-on display messages according to the groupings received from Thunderbird itself. It does not figure out the conversations groupings itself. There are some known issues in Thunderbird where it may group messages into conversations incorrectly:
+* https://bugzilla.mozilla.org/show_bug.cgi?id=521633
+* https://bugzilla.mozilla.org/show_bug.cgi?id=1727169
 + **Font inconsistencies / small fonts / font issues**  
 See [[Fonts]]
 + **There is some delay when unfolding a message / the message takes forever to display / the message seems to resize very fast when I first open it.**  
