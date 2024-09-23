@@ -1,1 +1,1 @@
-This is page is outdated. Please head over to the <a href="http://en.flossmanuals.net/thunderbird/thunderbird-conversations/">Thunderbird FLOSS manual (preliminary version)</a>.
+This is page is outdated. Please head over to the <a href="https://archive.flossmanuals.net/thunderbird/thunderbird-conversations.html">Thunderbird FLOSS manual (preliminary version)</a>.
