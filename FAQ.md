@@ -4,6 +4,7 @@
 * When displaying a sent message, it is grouped with another unrelated conversation. This is [an underlying issue in Thunderbird](https://bugzilla.mozilla.org/show_bug.cgi?id=646225)
 
 ## Compatibility
++ **Betterbird is not supported**. If it works, it works. If it doesn't work, then sorry, we are not doing specific work to support it. We may take patches for fixes (depending on complexity), but otherwise you're on your own.
 + The **stable version** of Conversations on `addons.mozilla.org` is compatible with the **stable version** of Thunderbird. Sometimes stable support can lag, but we do our best to keep up to date.
 + There is no version of Conversations guaranteed to work the "beta" channels of Thunderbird. We can't afford to maintain more than two branches in case that there should be breaking changes in Thunderbird.
 
